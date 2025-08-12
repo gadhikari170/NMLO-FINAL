@@ -1,0 +1,4422 @@
+[
+  {
+    "id": "trid-1831485",
+    "law": "TRID",
+    "stem": "Which statement is correct about When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 7 business days before closing",
+      "Within 1 business day",
+      "Within 3 business days",
+      "At least 3 days before closing"
+    ],
+    "answerIndex": 2,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-1690207",
+    "law": "TRID",
+    "stem": "Exam check: When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "Within 1 business day",
+      "At least 3 days before closing",
+      "At least 7 business days before closing",
+      "Within 3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-3613523",
+    "law": "TRID",
+    "stem": "Under federal law, When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "Within 1 business day",
+      "Within 3 business days",
+      "At least 7 business days before closing",
+      "At least 3 days before closing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-8236402",
+    "law": "TRID",
+    "stem": "Remember: When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 7 business days before closing",
+      "At least 3 days before closing",
+      "Within 3 business days",
+      "Within 1 business day"
+    ],
+    "answerIndex": 2,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-7276287",
+    "law": "TRID",
+    "stem": "For the test, When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 3 days before closing",
+      "Within 3 business days",
+      "Within 1 business day",
+      "At least 7 business days before closing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-5793701",
+    "law": "TRID",
+    "stem": "What applies to When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 3 days before closing",
+      "At least 7 business days before closing",
+      "Within 3 business days",
+      "Within 1 business day"
+    ],
+    "answerIndex": 2,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-133413",
+    "law": "TRID",
+    "stem": "Which statement is correct about How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "1 business day",
+      "No timing rule",
+      "7 calendar days",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-1461634",
+    "law": "TRID",
+    "stem": "Exam check: How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "No timing rule",
+      "3 business days",
+      "7 calendar days",
+      "1 business day"
+    ],
+    "answerIndex": 1,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-1432157",
+    "law": "TRID",
+    "stem": "Under federal law, How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "1 business day",
+      "7 calendar days",
+      "3 business days",
+      "No timing rule"
+    ],
+    "answerIndex": 2,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-3017137",
+    "law": "TRID",
+    "stem": "Remember: How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "1 business day",
+      "No timing rule",
+      "7 calendar days",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-6521637",
+    "law": "TRID",
+    "stem": "For the test, How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "No timing rule",
+      "3 business days",
+      "1 business day",
+      "7 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-1297472",
+    "law": "TRID",
+    "stem": "What applies to How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "No timing rule",
+      "1 business day",
+      "7 calendar days",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-9145868",
+    "law": "TRID",
+    "stem": "Which statement is correct about Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "Change in insurance carrier",
+      "Borrower name typo",
+      "APR becomes inaccurate beyond tolerance",
+      "Seller credit correction"
+    ],
+    "answerIndex": 2,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-2848775",
+    "law": "TRID",
+    "stem": "Exam check: Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "Seller credit correction",
+      "Change in insurance carrier",
+      "APR becomes inaccurate beyond tolerance",
+      "Borrower name typo"
+    ],
+    "answerIndex": 2,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-3323135",
+    "law": "TRID",
+    "stem": "Under federal law, Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "Seller credit correction",
+      "Change in insurance carrier",
+      "Borrower name typo",
+      "APR becomes inaccurate beyond tolerance"
+    ],
+    "answerIndex": 3,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-7485845",
+    "law": "TRID",
+    "stem": "Remember: Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "APR becomes inaccurate beyond tolerance",
+      "Seller credit correction",
+      "Borrower name typo",
+      "Change in insurance carrier"
+    ],
+    "answerIndex": 0,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-7861405",
+    "law": "TRID",
+    "stem": "For the test, Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "APR becomes inaccurate beyond tolerance",
+      "Change in insurance carrier",
+      "Seller credit correction",
+      "Borrower name typo"
+    ],
+    "answerIndex": 0,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-4950710",
+    "law": "TRID",
+    "stem": "What applies to Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "Change in insurance carrier",
+      "APR becomes inaccurate beyond tolerance",
+      "Seller credit correction",
+      "Borrower name typo"
+    ],
+    "answerIndex": 1,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "respa-3044180",
+    "law": "RESPA",
+    "stem": "Which statement is correct about What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Discrimination in credit",
+      "Kickbacks and unearned fees for referrals",
+      "Negative amortization",
+      "Prepayment penalties"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-4585829",
+    "law": "RESPA",
+    "stem": "Exam check: What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Discrimination in credit",
+      "Prepayment penalties",
+      "Negative amortization",
+      "Kickbacks and unearned fees for referrals"
+    ],
+    "answerIndex": 3,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-8133125",
+    "law": "RESPA",
+    "stem": "Under federal law, What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Kickbacks and unearned fees for referrals",
+      "Negative amortization",
+      "Prepayment penalties",
+      "Discrimination in credit"
+    ],
+    "answerIndex": 0,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-8516553",
+    "law": "RESPA",
+    "stem": "Remember: What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Prepayment penalties",
+      "Kickbacks and unearned fees for referrals",
+      "Discrimination in credit",
+      "Negative amortization"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-9427859",
+    "law": "RESPA",
+    "stem": "For the test, What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Discrimination in credit",
+      "Prepayment penalties",
+      "Negative amortization",
+      "Kickbacks and unearned fees for referrals"
+    ],
+    "answerIndex": 3,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-3220916",
+    "law": "RESPA",
+    "stem": "What applies to What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Negative amortization",
+      "Kickbacks and unearned fees for referrals",
+      "Discrimination in credit",
+      "Prepayment penalties"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "ecoa-2445415",
+    "law": "ECOA",
+    "stem": "Which statement is correct about Adverse action notice for a completed application is due within:",
+    "choices": [
+      "10 calendar days",
+      "30 calendar days",
+      "3 business days",
+      "60 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "ecoa-6860239",
+    "law": "ECOA",
+    "stem": "Exam check: Adverse action notice for a completed application is due within:",
+    "choices": [
+      "60 calendar days",
+      "3 business days",
+      "10 calendar days",
+      "30 calendar days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "ecoa-2227945",
+    "law": "ECOA",
+    "stem": "Under federal law, Adverse action notice for a completed application is due within:",
+    "choices": [
+      "30 calendar days",
+      "3 business days",
+      "60 calendar days",
+      "10 calendar days"
+    ],
+    "answerIndex": 0,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "ecoa-6800656",
+    "law": "ECOA",
+    "stem": "Remember: Adverse action notice for a completed application is due within:",
+    "choices": [
+      "30 calendar days",
+      "3 business days",
+      "10 calendar days",
+      "60 calendar days"
+    ],
+    "answerIndex": 0,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "ecoa-1309584",
+    "law": "ECOA",
+    "stem": "For the test, Adverse action notice for a completed application is due within:",
+    "choices": [
+      "10 calendar days",
+      "3 business days",
+      "60 calendar days",
+      "30 calendar days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "ecoa-3109370",
+    "law": "ECOA",
+    "stem": "What applies to Adverse action notice for a completed application is due within:",
+    "choices": [
+      "3 business days",
+      "30 calendar days",
+      "10 calendar days",
+      "60 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "hmda-3760666",
+    "law": "HMDA",
+    "stem": "Which statement is correct about What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Enforce do\u2011not\u2011call rules",
+      "Set interest rates",
+      "Verify escrow cushions",
+      "Report mortgage data to identify lending patterns"
+    ],
+    "answerIndex": 3,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "hmda-1932511",
+    "law": "HMDA",
+    "stem": "Exam check: What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Report mortgage data to identify lending patterns",
+      "Verify escrow cushions",
+      "Set interest rates",
+      "Enforce do\u2011not\u2011call rules"
+    ],
+    "answerIndex": 0,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "hmda-8790234",
+    "law": "HMDA",
+    "stem": "Under federal law, What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Enforce do\u2011not\u2011call rules",
+      "Set interest rates",
+      "Report mortgage data to identify lending patterns",
+      "Verify escrow cushions"
+    ],
+    "answerIndex": 2,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "hmda-1500169",
+    "law": "HMDA",
+    "stem": "Remember: What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Set interest rates",
+      "Enforce do\u2011not\u2011call rules",
+      "Report mortgage data to identify lending patterns",
+      "Verify escrow cushions"
+    ],
+    "answerIndex": 2,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "hmda-3753414",
+    "law": "HMDA",
+    "stem": "For the test, What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Set interest rates",
+      "Verify escrow cushions",
+      "Report mortgage data to identify lending patterns",
+      "Enforce do\u2011not\u2011call rules"
+    ],
+    "answerIndex": 2,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "hmda-1994835",
+    "law": "HMDA",
+    "stem": "What applies to What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Set interest rates",
+      "Enforce do\u2011not\u2011call rules",
+      "Report mortgage data to identify lending patterns",
+      "Verify escrow cushions"
+    ],
+    "answerIndex": 2,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "tila-4284604",
+    "law": "TILA",
+    "stem": "Which statement is correct about What does APR represent?",
+    "choices": [
+      "Yearly cost of credit including certain fees",
+      "Total finance charge in dollars",
+      "Note rate only",
+      "Discount points only"
+    ],
+    "answerIndex": 0,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "tila-1440742",
+    "law": "TILA",
+    "stem": "Exam check: What does APR represent?",
+    "choices": [
+      "Total finance charge in dollars",
+      "Note rate only",
+      "Discount points only",
+      "Yearly cost of credit including certain fees"
+    ],
+    "answerIndex": 3,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "tila-2585699",
+    "law": "TILA",
+    "stem": "Under federal law, What does APR represent?",
+    "choices": [
+      "Yearly cost of credit including certain fees",
+      "Note rate only",
+      "Total finance charge in dollars",
+      "Discount points only"
+    ],
+    "answerIndex": 0,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "tila-8144053",
+    "law": "TILA",
+    "stem": "Remember: What does APR represent?",
+    "choices": [
+      "Yearly cost of credit including certain fees",
+      "Total finance charge in dollars",
+      "Discount points only",
+      "Note rate only"
+    ],
+    "answerIndex": 0,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "tila-8920999",
+    "law": "TILA",
+    "stem": "For the test, What does APR represent?",
+    "choices": [
+      "Yearly cost of credit including certain fees",
+      "Total finance charge in dollars",
+      "Note rate only",
+      "Discount points only"
+    ],
+    "answerIndex": 0,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "tila-2257313",
+    "law": "TILA",
+    "stem": "What applies to What does APR represent?",
+    "choices": [
+      "Discount points only",
+      "Total finance charge in dollars",
+      "Yearly cost of credit including certain fees",
+      "Note rate only"
+    ],
+    "answerIndex": 2,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "tila-2267364",
+    "law": "TILA",
+    "stem": "Which statement is correct about How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "No rescission",
+      "15 business days",
+      "3 business days",
+      "7 calendar days"
+    ],
+    "answerIndex": 2,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "tila-2118127",
+    "law": "TILA",
+    "stem": "Exam check: How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "15 business days",
+      "No rescission",
+      "3 business days",
+      "7 calendar days"
+    ],
+    "answerIndex": 2,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "tila-8262979",
+    "law": "TILA",
+    "stem": "Under federal law, How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "3 business days",
+      "15 business days",
+      "No rescission",
+      "7 calendar days"
+    ],
+    "answerIndex": 0,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "tila-1108681",
+    "law": "TILA",
+    "stem": "Remember: How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "15 business days",
+      "7 calendar days",
+      "No rescission",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "tila-2258958",
+    "law": "TILA",
+    "stem": "For the test, How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "3 business days",
+      "7 calendar days",
+      "No rescission",
+      "15 business days"
+    ],
+    "answerIndex": 0,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "tila-4056691",
+    "law": "TILA",
+    "stem": "What applies to How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "No rescission",
+      "3 business days",
+      "15 business days",
+      "7 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "glba-7761038",
+    "law": "GLBA",
+    "stem": "Which statement is correct about GLBA requires institutions to:",
+    "choices": [
+      "Provide privacy notices and safeguard customer information",
+      "Publish rates weekly",
+      "Offer ARMs only",
+      "Submit HMDA quarterly"
+    ],
+    "answerIndex": 0,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "glba-5299609",
+    "law": "GLBA",
+    "stem": "Exam check: GLBA requires institutions to:",
+    "choices": [
+      "Provide privacy notices and safeguard customer information",
+      "Offer ARMs only",
+      "Publish rates weekly",
+      "Submit HMDA quarterly"
+    ],
+    "answerIndex": 0,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "glba-5985613",
+    "law": "GLBA",
+    "stem": "Under federal law, GLBA requires institutions to:",
+    "choices": [
+      "Submit HMDA quarterly",
+      "Offer ARMs only",
+      "Publish rates weekly",
+      "Provide privacy notices and safeguard customer information"
+    ],
+    "answerIndex": 3,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "glba-9642519",
+    "law": "GLBA",
+    "stem": "Remember: GLBA requires institutions to:",
+    "choices": [
+      "Publish rates weekly",
+      "Offer ARMs only",
+      "Submit HMDA quarterly",
+      "Provide privacy notices and safeguard customer information"
+    ],
+    "answerIndex": 3,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "glba-9528109",
+    "law": "GLBA",
+    "stem": "For the test, GLBA requires institutions to:",
+    "choices": [
+      "Offer ARMs only",
+      "Provide privacy notices and safeguard customer information",
+      "Submit HMDA quarterly",
+      "Publish rates weekly"
+    ],
+    "answerIndex": 1,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "glba-3833783",
+    "law": "GLBA",
+    "stem": "What applies to GLBA requires institutions to:",
+    "choices": [
+      "Offer ARMs only",
+      "Submit HMDA quarterly",
+      "Publish rates weekly",
+      "Provide privacy notices and safeguard customer information"
+    ],
+    "answerIndex": 3,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "patriot-3209410",
+    "law": "PATRIOT",
+    "stem": "Which statement is correct about CIP primarily requires lenders to:",
+    "choices": [
+      "Set points and fees limits",
+      "Disclose AfBA",
+      "Provide credit score disclosure",
+      "Verify identity of applicants to deter money laundering"
+    ],
+    "answerIndex": 3,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "patriot-9560163",
+    "law": "PATRIOT",
+    "stem": "Exam check: CIP primarily requires lenders to:",
+    "choices": [
+      "Disclose AfBA",
+      "Provide credit score disclosure",
+      "Set points and fees limits",
+      "Verify identity of applicants to deter money laundering"
+    ],
+    "answerIndex": 3,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "patriot-4036152",
+    "law": "PATRIOT",
+    "stem": "Under federal law, CIP primarily requires lenders to:",
+    "choices": [
+      "Disclose AfBA",
+      "Set points and fees limits",
+      "Provide credit score disclosure",
+      "Verify identity of applicants to deter money laundering"
+    ],
+    "answerIndex": 3,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "patriot-6486894",
+    "law": "PATRIOT",
+    "stem": "Remember: CIP primarily requires lenders to:",
+    "choices": [
+      "Verify identity of applicants to deter money laundering",
+      "Provide credit score disclosure",
+      "Disclose AfBA",
+      "Set points and fees limits"
+    ],
+    "answerIndex": 0,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "patriot-7519381",
+    "law": "PATRIOT",
+    "stem": "For the test, CIP primarily requires lenders to:",
+    "choices": [
+      "Verify identity of applicants to deter money laundering",
+      "Set points and fees limits",
+      "Provide credit score disclosure",
+      "Disclose AfBA"
+    ],
+    "answerIndex": 0,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "patriot-8911610",
+    "law": "PATRIOT",
+    "stem": "What applies to CIP primarily requires lenders to:",
+    "choices": [
+      "Set points and fees limits",
+      "Disclose AfBA",
+      "Verify identity of applicants to deter money laundering",
+      "Provide credit score disclosure"
+    ],
+    "answerIndex": 2,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "map-8517049",
+    "law": "MAP",
+    "stem": "Which statement is correct about Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "Misrepresentations in mortgage advertising",
+      "ARM adjustments",
+      "Sharing NPPI with affiliates",
+      "Servicing transfers"
+    ],
+    "answerIndex": 0,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "map-3636948",
+    "law": "MAP",
+    "stem": "Exam check: Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "ARM adjustments",
+      "Misrepresentations in mortgage advertising",
+      "Sharing NPPI with affiliates",
+      "Servicing transfers"
+    ],
+    "answerIndex": 1,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "map-8028673",
+    "law": "MAP",
+    "stem": "Under federal law, Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "ARM adjustments",
+      "Servicing transfers",
+      "Misrepresentations in mortgage advertising",
+      "Sharing NPPI with affiliates"
+    ],
+    "answerIndex": 2,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "map-800779",
+    "law": "MAP",
+    "stem": "Remember: Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "Servicing transfers",
+      "Misrepresentations in mortgage advertising",
+      "Sharing NPPI with affiliates",
+      "ARM adjustments"
+    ],
+    "answerIndex": 1,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "map-511980",
+    "law": "MAP",
+    "stem": "For the test, Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "ARM adjustments",
+      "Sharing NPPI with affiliates",
+      "Servicing transfers",
+      "Misrepresentations in mortgage advertising"
+    ],
+    "answerIndex": 3,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "map-2584778",
+    "law": "MAP",
+    "stem": "What applies to Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "Servicing transfers",
+      "Misrepresentations in mortgage advertising",
+      "ARM adjustments",
+      "Sharing NPPI with affiliates"
+    ],
+    "answerIndex": 1,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "hpml-5106472",
+    "law": "HPML",
+    "stem": "Which statement is correct about HPML rules commonly require:",
+    "choices": [
+      "Negative amortization",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Prepayment penalties on all loans",
+      "Waiver of ATR"
+    ],
+    "answerIndex": 1,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "hpml-6940453",
+    "law": "HPML",
+    "stem": "Exam check: HPML rules commonly require:",
+    "choices": [
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Negative amortization",
+      "Prepayment penalties on all loans",
+      "Waiver of ATR"
+    ],
+    "answerIndex": 0,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "hpml-399306",
+    "law": "HPML",
+    "stem": "Under federal law, HPML rules commonly require:",
+    "choices": [
+      "Waiver of ATR",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Prepayment penalties on all loans",
+      "Negative amortization"
+    ],
+    "answerIndex": 1,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "hpml-2483899",
+    "law": "HPML",
+    "stem": "Remember: HPML rules commonly require:",
+    "choices": [
+      "Negative amortization",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Prepayment penalties on all loans",
+      "Waiver of ATR"
+    ],
+    "answerIndex": 1,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "hpml-9006181",
+    "law": "HPML",
+    "stem": "For the test, HPML rules commonly require:",
+    "choices": [
+      "Waiver of ATR",
+      "Prepayment penalties on all loans",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Negative amortization"
+    ],
+    "answerIndex": 2,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "hpml-9362685",
+    "law": "HPML",
+    "stem": "What applies to HPML rules commonly require:",
+    "choices": [
+      "Waiver of ATR",
+      "Prepayment penalties on all loans",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Negative amortization"
+    ],
+    "answerIndex": 2,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "hoepa-4512073",
+    "law": "HOEPA",
+    "stem": "Which statement is correct about HOEPA rules protect:",
+    "choices": [
+      "Reverse mortgages only",
+      "High\u2011cost mortgages",
+      "Qualified mortgages",
+      "Open\u2011end HELOCs only"
+    ],
+    "answerIndex": 1,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "hoepa-9141169",
+    "law": "HOEPA",
+    "stem": "Exam check: HOEPA rules protect:",
+    "choices": [
+      "Qualified mortgages",
+      "Open\u2011end HELOCs only",
+      "Reverse mortgages only",
+      "High\u2011cost mortgages"
+    ],
+    "answerIndex": 3,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "hoepa-3219884",
+    "law": "HOEPA",
+    "stem": "Under federal law, HOEPA rules protect:",
+    "choices": [
+      "Qualified mortgages",
+      "Reverse mortgages only",
+      "High\u2011cost mortgages",
+      "Open\u2011end HELOCs only"
+    ],
+    "answerIndex": 2,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "hoepa-8290781",
+    "law": "HOEPA",
+    "stem": "Remember: HOEPA rules protect:",
+    "choices": [
+      "High\u2011cost mortgages",
+      "Reverse mortgages only",
+      "Open\u2011end HELOCs only",
+      "Qualified mortgages"
+    ],
+    "answerIndex": 0,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "hoepa-7085325",
+    "law": "HOEPA",
+    "stem": "For the test, HOEPA rules protect:",
+    "choices": [
+      "Reverse mortgages only",
+      "Qualified mortgages",
+      "High\u2011cost mortgages",
+      "Open\u2011end HELOCs only"
+    ],
+    "answerIndex": 2,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "hoepa-5025202",
+    "law": "HOEPA",
+    "stem": "What applies to HOEPA rules protect:",
+    "choices": [
+      "Open\u2011end HELOCs only",
+      "Reverse mortgages only",
+      "Qualified mortgages",
+      "High\u2011cost mortgages"
+    ],
+    "answerIndex": 3,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "trid-4576442",
+    "law": "TRID",
+    "stem": "Which statement is correct about Only a reasonable credit report fee may be collected before intent to proceed.",
+    "choices": [
+      "Only appraisal fee allowed",
+      "True",
+      "Any third-party fee allowed",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "Before intent to proceed, generally only a reasonable credit report fee can be collected."
+  },
+  {
+    "id": "trid-5442744",
+    "law": "TRID",
+    "stem": "Exam check: Only a reasonable credit report fee may be collected before intent to proceed.",
+    "choices": [
+      "False",
+      "True",
+      "Only appraisal fee allowed",
+      "Any third-party fee allowed"
+    ],
+    "answerIndex": 1,
+    "explanation": "Before intent to proceed, generally only a reasonable credit report fee can be collected."
+  },
+  {
+    "id": "trid-5180069",
+    "law": "TRID",
+    "stem": "Under federal law, Only a reasonable credit report fee may be collected before intent to proceed.",
+    "choices": [
+      "True",
+      "False",
+      "Only appraisal fee allowed",
+      "Any third-party fee allowed"
+    ],
+    "answerIndex": 0,
+    "explanation": "Before intent to proceed, generally only a reasonable credit report fee can be collected."
+  },
+  {
+    "id": "trid-2948095",
+    "law": "TRID",
+    "stem": "Remember: Only a reasonable credit report fee may be collected before intent to proceed.",
+    "choices": [
+      "False",
+      "Any third-party fee allowed",
+      "Only appraisal fee allowed",
+      "True"
+    ],
+    "answerIndex": 3,
+    "explanation": "Before intent to proceed, generally only a reasonable credit report fee can be collected."
+  },
+  {
+    "id": "trid-4649526",
+    "law": "TRID",
+    "stem": "For the test, Only a reasonable credit report fee may be collected before intent to proceed.",
+    "choices": [
+      "False",
+      "True",
+      "Only appraisal fee allowed",
+      "Any third-party fee allowed"
+    ],
+    "answerIndex": 1,
+    "explanation": "Before intent to proceed, generally only a reasonable credit report fee can be collected."
+  },
+  {
+    "id": "trid-8883801",
+    "law": "TRID",
+    "stem": "What applies to Only a reasonable credit report fee may be collected before intent to proceed.",
+    "choices": [
+      "Only appraisal fee allowed",
+      "False",
+      "True",
+      "Any third-party fee allowed"
+    ],
+    "answerIndex": 2,
+    "explanation": "Before intent to proceed, generally only a reasonable credit report fee can be collected."
+  },
+  {
+    "id": "e\u2011sign-9711764",
+    "law": "E\u2011SIGN",
+    "stem": "Which statement is correct about Consumers must demonstrate ability to access electronic disclosures before e\u2011delivery.",
+    "choices": [
+      "Only for ARMs",
+      "False",
+      "True",
+      "Only if they opt out"
+    ],
+    "answerIndex": 2,
+    "explanation": "E\u2011SIGN requires consent that reasonably demonstrates access to electronic information."
+  },
+  {
+    "id": "e\u2011sign-1201766",
+    "law": "E\u2011SIGN",
+    "stem": "Exam check: Consumers must demonstrate ability to access electronic disclosures before e\u2011delivery.",
+    "choices": [
+      "Only if they opt out",
+      "True",
+      "False",
+      "Only for ARMs"
+    ],
+    "answerIndex": 1,
+    "explanation": "E\u2011SIGN requires consent that reasonably demonstrates access to electronic information."
+  },
+  {
+    "id": "e\u2011sign-3314724",
+    "law": "E\u2011SIGN",
+    "stem": "Under federal law, Consumers must demonstrate ability to access electronic disclosures before e\u2011delivery.",
+    "choices": [
+      "Only for ARMs",
+      "Only if they opt out",
+      "True",
+      "False"
+    ],
+    "answerIndex": 2,
+    "explanation": "E\u2011SIGN requires consent that reasonably demonstrates access to electronic information."
+  },
+  {
+    "id": "e\u2011sign-8190141",
+    "law": "E\u2011SIGN",
+    "stem": "Remember: Consumers must demonstrate ability to access electronic disclosures before e\u2011delivery.",
+    "choices": [
+      "Only if they opt out",
+      "False",
+      "Only for ARMs",
+      "True"
+    ],
+    "answerIndex": 3,
+    "explanation": "E\u2011SIGN requires consent that reasonably demonstrates access to electronic information."
+  },
+  {
+    "id": "e\u2011sign-9138439",
+    "law": "E\u2011SIGN",
+    "stem": "For the test, Consumers must demonstrate ability to access electronic disclosures before e\u2011delivery.",
+    "choices": [
+      "True",
+      "Only for ARMs",
+      "Only if they opt out",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "E\u2011SIGN requires consent that reasonably demonstrates access to electronic information."
+  },
+  {
+    "id": "e\u2011sign-5709711",
+    "law": "E\u2011SIGN",
+    "stem": "What applies to Consumers must demonstrate ability to access electronic disclosures before e\u2011delivery.",
+    "choices": [
+      "False",
+      "Only for ARMs",
+      "True",
+      "Only if they opt out"
+    ],
+    "answerIndex": 2,
+    "explanation": "E\u2011SIGN requires consent that reasonably demonstrates access to electronic information."
+  },
+  {
+    "id": "fair housing-5383241",
+    "law": "Fair Housing",
+    "stem": "Which statement is correct about Steering based on protected class is illegal.",
+    "choices": [
+      "False",
+      "Allowed with disclosure",
+      "Only illegal for rentals",
+      "True"
+    ],
+    "answerIndex": 3,
+    "explanation": "Steering clients based on protected characteristics violates the Fair Housing Act."
+  },
+  {
+    "id": "fair housing-9711509",
+    "law": "Fair Housing",
+    "stem": "Exam check: Steering based on protected class is illegal.",
+    "choices": [
+      "Allowed with disclosure",
+      "True",
+      "Only illegal for rentals",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "Steering clients based on protected characteristics violates the Fair Housing Act."
+  },
+  {
+    "id": "fair housing-4609336",
+    "law": "Fair Housing",
+    "stem": "Under federal law, Steering based on protected class is illegal.",
+    "choices": [
+      "Allowed with disclosure",
+      "Only illegal for rentals",
+      "True",
+      "False"
+    ],
+    "answerIndex": 2,
+    "explanation": "Steering clients based on protected characteristics violates the Fair Housing Act."
+  },
+  {
+    "id": "fair housing-9187867",
+    "law": "Fair Housing",
+    "stem": "Remember: Steering based on protected class is illegal.",
+    "choices": [
+      "Allowed with disclosure",
+      "True",
+      "Only illegal for rentals",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "Steering clients based on protected characteristics violates the Fair Housing Act."
+  },
+  {
+    "id": "fair housing-334456",
+    "law": "Fair Housing",
+    "stem": "For the test, Steering based on protected class is illegal.",
+    "choices": [
+      "True",
+      "Only illegal for rentals",
+      "False",
+      "Allowed with disclosure"
+    ],
+    "answerIndex": 0,
+    "explanation": "Steering clients based on protected characteristics violates the Fair Housing Act."
+  },
+  {
+    "id": "fair housing-8252039",
+    "law": "Fair Housing",
+    "stem": "What applies to Steering based on protected class is illegal.",
+    "choices": [
+      "Allowed with disclosure",
+      "Only illegal for rentals",
+      "True",
+      "False"
+    ],
+    "answerIndex": 2,
+    "explanation": "Steering clients based on protected characteristics violates the Fair Housing Act."
+  },
+  {
+    "id": "scn-6934738",
+    "law": "TRID (Scenario)",
+    "stem": "You issue a CD on Monday for a Friday closing. On Tuesday, APR increases beyond tolerance due to a rate change. Borrower received the CD on Monday. What must happen next?",
+    "choices": [
+      "Issue revised CD; no new wait",
+      "Issue revised CD and wait new 3 business days",
+      "Issue revised LE only",
+      "Cancel and re-apply"
+    ],
+    "answerIndex": 1,
+    "explanation": "A new 3\u2011business\u2011day waiting period is required when APR becomes inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "scn-5458101",
+    "law": "TRID (Scenario)",
+    "stem": "Borrower gives name, income, SSN, property address, and estimated value on Monday; loan amount on Wednesday. By when must the LE be delivered or mailed?",
+    "choices": [
+      "By end of Monday",
+      "By end of Wednesday",
+      "Within 3 business days of receiving all six elements",
+      "Only 3 days before closing"
+    ],
+    "answerIndex": 2,
+    "explanation": "The LE is due within 3 specific business days after all six application elements are received."
+  },
+  {
+    "id": "scn-2124063",
+    "law": "RESPA (Scenario)",
+    "stem": "Your company owns part of a title agency. MLO refers the borrower there. What is required?",
+    "choices": [
+      "Nothing if rates are competitive",
+      "Provide AfBA disclosure at or before referral",
+      "Disclose at closing only",
+      "Give a credit instead of disclosing"
+    ],
+    "answerIndex": 1,
+    "explanation": "RESPA requires an AfBA disclosure at or before the time of referral when there is an ownership interest."
+  },
+  {
+    "id": "scn-4040131",
+    "law": "ECOA (Scenario)",
+    "stem": "Completed application is denied on underwriting grounds. When must the adverse action notice be provided?",
+    "choices": [
+      "10 calendar days",
+      "30 calendar days",
+      "45 calendar days",
+      "60 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg B requires notification within 30 days after receiving a completed application."
+  },
+  {
+    "id": "scn-7705746",
+    "law": "TILA (Scenario)",
+    "stem": "Two owners refinance their principal dwelling (not a purchase). How many Notice of Right to Cancel copies should each owner receive?",
+    "choices": [
+      "One copy each",
+      "Two copies each",
+      "Three copies each",
+      "None"
+    ],
+    "answerIndex": 1,
+    "explanation": "For rescindable transactions, each owner typically receives two copies of the notice."
+  },
+  {
+    "id": "scn-7374261",
+    "law": "HMDA (Scenario)",
+    "stem": "In\u2011person app: applicant declines to provide demographics. What should the MLO do?",
+    "choices": [
+      "Do not collect to avoid bias",
+      "Collect by visual observation or surname",
+      "Collect after closing",
+      "Mail a form later"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg C requires visual observation or surname for in\u2011person applications when the applicant declines."
+  },
+  {
+    "id": "scn-5787157",
+    "law": "HPML (Scenario)",
+    "stem": "Owner\u2011occupied, first\u2011lien HPML purchase. Which is required?",
+    "choices": [
+      "Escrow for taxes/insurance for a set period",
+      "No escrow ever",
+      "Negative amortization allowed",
+      "Waive ATR if DTI < 43%"
+    ],
+    "answerIndex": 0,
+    "explanation": "HPMLs require escrow accounts for a period (with exceptions) and other protections."
+  },
+  {
+    "id": "scn-3645819",
+    "law": "RESPA (Scenario)",
+    "stem": "Loan servicing will transfer on 6/15. What\u2019s the timing requirement for the notice?",
+    "choices": [
+      "At least 15 days before effective date",
+      "On the day of transfer",
+      "90 days before first payment",
+      "No notice is required"
+    ],
+    "answerIndex": 0,
+    "explanation": "Combined transfer notices include advance timing\u2014commonly 15 days before the effective date\u2014from the old servicer."
+  },
+  {
+    "id": "trid-1831485-v0",
+    "law": "TRID",
+    "stem": "Scenario: Which statement is correct about When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 7 business days before closing",
+      "Within 1 business day",
+      "Within 3 business days",
+      "At least 3 days before closing"
+    ],
+    "answerIndex": 2,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-1690207-v1",
+    "law": "TRID",
+    "stem": "Tip: Exam check: When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "Within 1 business day",
+      "At least 3 days before closing",
+      "At least 7 business days before closing",
+      "Within 3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-3613523-v2",
+    "law": "TRID",
+    "stem": "Key fact: Under federal law, When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "Within 1 business day",
+      "Within 3 business days",
+      "At least 7 business days before closing",
+      "At least 3 days before closing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-8236402-v3",
+    "law": "TRID",
+    "stem": "Note: Remember: When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 7 business days before closing",
+      "At least 3 days before closing",
+      "Within 3 business days",
+      "Within 1 business day"
+    ],
+    "answerIndex": 2,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-7276287-v4",
+    "law": "TRID",
+    "stem": "Check: For the test, When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 3 days before closing",
+      "Within 3 business days",
+      "Within 1 business day",
+      "At least 7 business days before closing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-5793701-v5",
+    "law": "TRID",
+    "stem": "Heads up: What applies to When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 3 days before closing",
+      "At least 7 business days before closing",
+      "Within 3 business days",
+      "Within 1 business day"
+    ],
+    "answerIndex": 2,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-133413-v6",
+    "law": "TRID",
+    "stem": "Scenario: Which statement is correct about How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "1 business day",
+      "No timing rule",
+      "7 calendar days",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-1461634-v7",
+    "law": "TRID",
+    "stem": "Tip: Exam check: How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "No timing rule",
+      "3 business days",
+      "7 calendar days",
+      "1 business day"
+    ],
+    "answerIndex": 1,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-1432157-v8",
+    "law": "TRID",
+    "stem": "Key fact: Under federal law, How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "1 business day",
+      "7 calendar days",
+      "3 business days",
+      "No timing rule"
+    ],
+    "answerIndex": 2,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-3017137-v9",
+    "law": "TRID",
+    "stem": "Note: Remember: How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "1 business day",
+      "No timing rule",
+      "7 calendar days",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-6521637-v10",
+    "law": "TRID",
+    "stem": "Check: For the test, How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "No timing rule",
+      "3 business days",
+      "1 business day",
+      "7 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-1297472-v11",
+    "law": "TRID",
+    "stem": "Heads up: What applies to How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "No timing rule",
+      "1 business day",
+      "7 calendar days",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-9145868-v12",
+    "law": "TRID",
+    "stem": "Scenario: Which statement is correct about Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "Change in insurance carrier",
+      "Borrower name typo",
+      "APR becomes inaccurate beyond tolerance",
+      "Seller credit correction"
+    ],
+    "answerIndex": 2,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-2848775-v13",
+    "law": "TRID",
+    "stem": "Tip: Exam check: Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "Seller credit correction",
+      "Change in insurance carrier",
+      "APR becomes inaccurate beyond tolerance",
+      "Borrower name typo"
+    ],
+    "answerIndex": 2,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-3323135-v14",
+    "law": "TRID",
+    "stem": "Key fact: Under federal law, Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "Seller credit correction",
+      "Change in insurance carrier",
+      "Borrower name typo",
+      "APR becomes inaccurate beyond tolerance"
+    ],
+    "answerIndex": 3,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-7485845-v15",
+    "law": "TRID",
+    "stem": "Note: Remember: Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "APR becomes inaccurate beyond tolerance",
+      "Seller credit correction",
+      "Borrower name typo",
+      "Change in insurance carrier"
+    ],
+    "answerIndex": 0,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-7861405-v16",
+    "law": "TRID",
+    "stem": "Check: For the test, Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "APR becomes inaccurate beyond tolerance",
+      "Change in insurance carrier",
+      "Seller credit correction",
+      "Borrower name typo"
+    ],
+    "answerIndex": 0,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-4950710-v17",
+    "law": "TRID",
+    "stem": "Heads up: What applies to Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "Change in insurance carrier",
+      "APR becomes inaccurate beyond tolerance",
+      "Seller credit correction",
+      "Borrower name typo"
+    ],
+    "answerIndex": 1,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "respa-3044180-v18",
+    "law": "RESPA",
+    "stem": "Scenario: Which statement is correct about What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Discrimination in credit",
+      "Kickbacks and unearned fees for referrals",
+      "Negative amortization",
+      "Prepayment penalties"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-4585829-v19",
+    "law": "RESPA",
+    "stem": "Tip: Exam check: What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Discrimination in credit",
+      "Prepayment penalties",
+      "Negative amortization",
+      "Kickbacks and unearned fees for referrals"
+    ],
+    "answerIndex": 3,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-8133125-v20",
+    "law": "RESPA",
+    "stem": "Key fact: Under federal law, What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Kickbacks and unearned fees for referrals",
+      "Negative amortization",
+      "Prepayment penalties",
+      "Discrimination in credit"
+    ],
+    "answerIndex": 0,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-8516553-v21",
+    "law": "RESPA",
+    "stem": "Note: Remember: What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Prepayment penalties",
+      "Kickbacks and unearned fees for referrals",
+      "Discrimination in credit",
+      "Negative amortization"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-9427859-v22",
+    "law": "RESPA",
+    "stem": "Check: For the test, What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Discrimination in credit",
+      "Prepayment penalties",
+      "Negative amortization",
+      "Kickbacks and unearned fees for referrals"
+    ],
+    "answerIndex": 3,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-3220916-v23",
+    "law": "RESPA",
+    "stem": "Heads up: What applies to What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Negative amortization",
+      "Kickbacks and unearned fees for referrals",
+      "Discrimination in credit",
+      "Prepayment penalties"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "ecoa-2445415-v24",
+    "law": "ECOA",
+    "stem": "Scenario: Which statement is correct about Adverse action notice for a completed application is due within:",
+    "choices": [
+      "10 calendar days",
+      "30 calendar days",
+      "3 business days",
+      "60 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "ecoa-6860239-v25",
+    "law": "ECOA",
+    "stem": "Tip: Exam check: Adverse action notice for a completed application is due within:",
+    "choices": [
+      "60 calendar days",
+      "3 business days",
+      "10 calendar days",
+      "30 calendar days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "ecoa-2227945-v26",
+    "law": "ECOA",
+    "stem": "Key fact: Under federal law, Adverse action notice for a completed application is due within:",
+    "choices": [
+      "30 calendar days",
+      "3 business days",
+      "60 calendar days",
+      "10 calendar days"
+    ],
+    "answerIndex": 0,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "ecoa-6800656-v27",
+    "law": "ECOA",
+    "stem": "Note: Remember: Adverse action notice for a completed application is due within:",
+    "choices": [
+      "30 calendar days",
+      "3 business days",
+      "10 calendar days",
+      "60 calendar days"
+    ],
+    "answerIndex": 0,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "ecoa-1309584-v28",
+    "law": "ECOA",
+    "stem": "Check: For the test, Adverse action notice for a completed application is due within:",
+    "choices": [
+      "10 calendar days",
+      "3 business days",
+      "60 calendar days",
+      "30 calendar days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "ecoa-3109370-v29",
+    "law": "ECOA",
+    "stem": "Heads up: What applies to Adverse action notice for a completed application is due within:",
+    "choices": [
+      "3 business days",
+      "30 calendar days",
+      "10 calendar days",
+      "60 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "hmda-3760666-v30",
+    "law": "HMDA",
+    "stem": "Scenario: Which statement is correct about What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Enforce do\u2011not\u2011call rules",
+      "Set interest rates",
+      "Verify escrow cushions",
+      "Report mortgage data to identify lending patterns"
+    ],
+    "answerIndex": 3,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "hmda-1932511-v31",
+    "law": "HMDA",
+    "stem": "Tip: Exam check: What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Report mortgage data to identify lending patterns",
+      "Verify escrow cushions",
+      "Set interest rates",
+      "Enforce do\u2011not\u2011call rules"
+    ],
+    "answerIndex": 0,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "hmda-8790234-v32",
+    "law": "HMDA",
+    "stem": "Key fact: Under federal law, What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Enforce do\u2011not\u2011call rules",
+      "Set interest rates",
+      "Report mortgage data to identify lending patterns",
+      "Verify escrow cushions"
+    ],
+    "answerIndex": 2,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "hmda-1500169-v33",
+    "law": "HMDA",
+    "stem": "Note: Remember: What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Set interest rates",
+      "Enforce do\u2011not\u2011call rules",
+      "Report mortgage data to identify lending patterns",
+      "Verify escrow cushions"
+    ],
+    "answerIndex": 2,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "hmda-3753414-v34",
+    "law": "HMDA",
+    "stem": "Check: For the test, What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Set interest rates",
+      "Verify escrow cushions",
+      "Report mortgage data to identify lending patterns",
+      "Enforce do\u2011not\u2011call rules"
+    ],
+    "answerIndex": 2,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "hmda-1994835-v35",
+    "law": "HMDA",
+    "stem": "Heads up: What applies to What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Set interest rates",
+      "Enforce do\u2011not\u2011call rules",
+      "Report mortgage data to identify lending patterns",
+      "Verify escrow cushions"
+    ],
+    "answerIndex": 2,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "tila-4284604-v36",
+    "law": "TILA",
+    "stem": "Scenario: Which statement is correct about What does APR represent?",
+    "choices": [
+      "Yearly cost of credit including certain fees",
+      "Total finance charge in dollars",
+      "Note rate only",
+      "Discount points only"
+    ],
+    "answerIndex": 0,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "tila-1440742-v37",
+    "law": "TILA",
+    "stem": "Tip: Exam check: What does APR represent?",
+    "choices": [
+      "Total finance charge in dollars",
+      "Note rate only",
+      "Discount points only",
+      "Yearly cost of credit including certain fees"
+    ],
+    "answerIndex": 3,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "tila-2585699-v38",
+    "law": "TILA",
+    "stem": "Key fact: Under federal law, What does APR represent?",
+    "choices": [
+      "Yearly cost of credit including certain fees",
+      "Note rate only",
+      "Total finance charge in dollars",
+      "Discount points only"
+    ],
+    "answerIndex": 0,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "tila-8144053-v39",
+    "law": "TILA",
+    "stem": "Note: Remember: What does APR represent?",
+    "choices": [
+      "Yearly cost of credit including certain fees",
+      "Total finance charge in dollars",
+      "Discount points only",
+      "Note rate only"
+    ],
+    "answerIndex": 0,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "tila-8920999-v40",
+    "law": "TILA",
+    "stem": "Check: For the test, What does APR represent?",
+    "choices": [
+      "Yearly cost of credit including certain fees",
+      "Total finance charge in dollars",
+      "Note rate only",
+      "Discount points only"
+    ],
+    "answerIndex": 0,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "tila-2257313-v41",
+    "law": "TILA",
+    "stem": "Heads up: What applies to What does APR represent?",
+    "choices": [
+      "Discount points only",
+      "Total finance charge in dollars",
+      "Yearly cost of credit including certain fees",
+      "Note rate only"
+    ],
+    "answerIndex": 2,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "tila-2267364-v42",
+    "law": "TILA",
+    "stem": "Scenario: Which statement is correct about How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "No rescission",
+      "15 business days",
+      "3 business days",
+      "7 calendar days"
+    ],
+    "answerIndex": 2,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "tila-2118127-v43",
+    "law": "TILA",
+    "stem": "Tip: Exam check: How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "15 business days",
+      "No rescission",
+      "3 business days",
+      "7 calendar days"
+    ],
+    "answerIndex": 2,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "tila-8262979-v44",
+    "law": "TILA",
+    "stem": "Key fact: Under federal law, How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "3 business days",
+      "15 business days",
+      "No rescission",
+      "7 calendar days"
+    ],
+    "answerIndex": 0,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "tila-1108681-v45",
+    "law": "TILA",
+    "stem": "Note: Remember: How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "15 business days",
+      "7 calendar days",
+      "No rescission",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "tila-2258958-v46",
+    "law": "TILA",
+    "stem": "Check: For the test, How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "3 business days",
+      "7 calendar days",
+      "No rescission",
+      "15 business days"
+    ],
+    "answerIndex": 0,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "tila-4056691-v47",
+    "law": "TILA",
+    "stem": "Heads up: What applies to How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "No rescission",
+      "3 business days",
+      "15 business days",
+      "7 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "glba-7761038-v48",
+    "law": "GLBA",
+    "stem": "Scenario: Which statement is correct about GLBA requires institutions to:",
+    "choices": [
+      "Provide privacy notices and safeguard customer information",
+      "Publish rates weekly",
+      "Offer ARMs only",
+      "Submit HMDA quarterly"
+    ],
+    "answerIndex": 0,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "glba-5299609-v49",
+    "law": "GLBA",
+    "stem": "Tip: Exam check: GLBA requires institutions to:",
+    "choices": [
+      "Provide privacy notices and safeguard customer information",
+      "Offer ARMs only",
+      "Publish rates weekly",
+      "Submit HMDA quarterly"
+    ],
+    "answerIndex": 0,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "glba-5985613-v50",
+    "law": "GLBA",
+    "stem": "Key fact: Under federal law, GLBA requires institutions to:",
+    "choices": [
+      "Submit HMDA quarterly",
+      "Offer ARMs only",
+      "Publish rates weekly",
+      "Provide privacy notices and safeguard customer information"
+    ],
+    "answerIndex": 3,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "glba-9642519-v51",
+    "law": "GLBA",
+    "stem": "Note: Remember: GLBA requires institutions to:",
+    "choices": [
+      "Publish rates weekly",
+      "Offer ARMs only",
+      "Submit HMDA quarterly",
+      "Provide privacy notices and safeguard customer information"
+    ],
+    "answerIndex": 3,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "glba-9528109-v52",
+    "law": "GLBA",
+    "stem": "Check: For the test, GLBA requires institutions to:",
+    "choices": [
+      "Offer ARMs only",
+      "Provide privacy notices and safeguard customer information",
+      "Submit HMDA quarterly",
+      "Publish rates weekly"
+    ],
+    "answerIndex": 1,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "glba-3833783-v53",
+    "law": "GLBA",
+    "stem": "Heads up: What applies to GLBA requires institutions to:",
+    "choices": [
+      "Offer ARMs only",
+      "Submit HMDA quarterly",
+      "Publish rates weekly",
+      "Provide privacy notices and safeguard customer information"
+    ],
+    "answerIndex": 3,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "patriot-3209410-v54",
+    "law": "PATRIOT",
+    "stem": "Scenario: Which statement is correct about CIP primarily requires lenders to:",
+    "choices": [
+      "Set points and fees limits",
+      "Disclose AfBA",
+      "Provide credit score disclosure",
+      "Verify identity of applicants to deter money laundering"
+    ],
+    "answerIndex": 3,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "patriot-9560163-v55",
+    "law": "PATRIOT",
+    "stem": "Tip: Exam check: CIP primarily requires lenders to:",
+    "choices": [
+      "Disclose AfBA",
+      "Provide credit score disclosure",
+      "Set points and fees limits",
+      "Verify identity of applicants to deter money laundering"
+    ],
+    "answerIndex": 3,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "patriot-4036152-v56",
+    "law": "PATRIOT",
+    "stem": "Key fact: Under federal law, CIP primarily requires lenders to:",
+    "choices": [
+      "Disclose AfBA",
+      "Set points and fees limits",
+      "Provide credit score disclosure",
+      "Verify identity of applicants to deter money laundering"
+    ],
+    "answerIndex": 3,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "patriot-6486894-v57",
+    "law": "PATRIOT",
+    "stem": "Note: Remember: CIP primarily requires lenders to:",
+    "choices": [
+      "Verify identity of applicants to deter money laundering",
+      "Provide credit score disclosure",
+      "Disclose AfBA",
+      "Set points and fees limits"
+    ],
+    "answerIndex": 0,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "patriot-7519381-v58",
+    "law": "PATRIOT",
+    "stem": "Check: For the test, CIP primarily requires lenders to:",
+    "choices": [
+      "Verify identity of applicants to deter money laundering",
+      "Set points and fees limits",
+      "Provide credit score disclosure",
+      "Disclose AfBA"
+    ],
+    "answerIndex": 0,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "patriot-8911610-v59",
+    "law": "PATRIOT",
+    "stem": "Heads up: What applies to CIP primarily requires lenders to:",
+    "choices": [
+      "Set points and fees limits",
+      "Disclose AfBA",
+      "Verify identity of applicants to deter money laundering",
+      "Provide credit score disclosure"
+    ],
+    "answerIndex": 2,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "map-8517049-v60",
+    "law": "MAP",
+    "stem": "Scenario: Which statement is correct about Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "Misrepresentations in mortgage advertising",
+      "ARM adjustments",
+      "Sharing NPPI with affiliates",
+      "Servicing transfers"
+    ],
+    "answerIndex": 0,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "map-3636948-v61",
+    "law": "MAP",
+    "stem": "Tip: Exam check: Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "ARM adjustments",
+      "Misrepresentations in mortgage advertising",
+      "Sharing NPPI with affiliates",
+      "Servicing transfers"
+    ],
+    "answerIndex": 1,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "map-8028673-v62",
+    "law": "MAP",
+    "stem": "Key fact: Under federal law, Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "ARM adjustments",
+      "Servicing transfers",
+      "Misrepresentations in mortgage advertising",
+      "Sharing NPPI with affiliates"
+    ],
+    "answerIndex": 2,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "map-800779-v63",
+    "law": "MAP",
+    "stem": "Note: Remember: Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "Servicing transfers",
+      "Misrepresentations in mortgage advertising",
+      "Sharing NPPI with affiliates",
+      "ARM adjustments"
+    ],
+    "answerIndex": 1,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "map-511980-v64",
+    "law": "MAP",
+    "stem": "Check: For the test, Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "ARM adjustments",
+      "Sharing NPPI with affiliates",
+      "Servicing transfers",
+      "Misrepresentations in mortgage advertising"
+    ],
+    "answerIndex": 3,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "map-2584778-v65",
+    "law": "MAP",
+    "stem": "Heads up: What applies to Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "Servicing transfers",
+      "Misrepresentations in mortgage advertising",
+      "ARM adjustments",
+      "Sharing NPPI with affiliates"
+    ],
+    "answerIndex": 1,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "hpml-5106472-v66",
+    "law": "HPML",
+    "stem": "Scenario: Which statement is correct about HPML rules commonly require:",
+    "choices": [
+      "Negative amortization",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Prepayment penalties on all loans",
+      "Waiver of ATR"
+    ],
+    "answerIndex": 1,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "hpml-6940453-v67",
+    "law": "HPML",
+    "stem": "Tip: Exam check: HPML rules commonly require:",
+    "choices": [
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Negative amortization",
+      "Prepayment penalties on all loans",
+      "Waiver of ATR"
+    ],
+    "answerIndex": 0,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "hpml-399306-v68",
+    "law": "HPML",
+    "stem": "Key fact: Under federal law, HPML rules commonly require:",
+    "choices": [
+      "Waiver of ATR",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Prepayment penalties on all loans",
+      "Negative amortization"
+    ],
+    "answerIndex": 1,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "hpml-2483899-v69",
+    "law": "HPML",
+    "stem": "Note: Remember: HPML rules commonly require:",
+    "choices": [
+      "Negative amortization",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Prepayment penalties on all loans",
+      "Waiver of ATR"
+    ],
+    "answerIndex": 1,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "hpml-9006181-v70",
+    "law": "HPML",
+    "stem": "Check: For the test, HPML rules commonly require:",
+    "choices": [
+      "Waiver of ATR",
+      "Prepayment penalties on all loans",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Negative amortization"
+    ],
+    "answerIndex": 2,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "hpml-9362685-v71",
+    "law": "HPML",
+    "stem": "Heads up: What applies to HPML rules commonly require:",
+    "choices": [
+      "Waiver of ATR",
+      "Prepayment penalties on all loans",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Negative amortization"
+    ],
+    "answerIndex": 2,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "hoepa-4512073-v72",
+    "law": "HOEPA",
+    "stem": "Scenario: Which statement is correct about HOEPA rules protect:",
+    "choices": [
+      "Reverse mortgages only",
+      "High\u2011cost mortgages",
+      "Qualified mortgages",
+      "Open\u2011end HELOCs only"
+    ],
+    "answerIndex": 1,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "hoepa-9141169-v73",
+    "law": "HOEPA",
+    "stem": "Tip: Exam check: HOEPA rules protect:",
+    "choices": [
+      "Qualified mortgages",
+      "Open\u2011end HELOCs only",
+      "Reverse mortgages only",
+      "High\u2011cost mortgages"
+    ],
+    "answerIndex": 3,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "hoepa-3219884-v74",
+    "law": "HOEPA",
+    "stem": "Key fact: Under federal law, HOEPA rules protect:",
+    "choices": [
+      "Qualified mortgages",
+      "Reverse mortgages only",
+      "High\u2011cost mortgages",
+      "Open\u2011end HELOCs only"
+    ],
+    "answerIndex": 2,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "hoepa-8290781-v75",
+    "law": "HOEPA",
+    "stem": "Note: Remember: HOEPA rules protect:",
+    "choices": [
+      "High\u2011cost mortgages",
+      "Reverse mortgages only",
+      "Open\u2011end HELOCs only",
+      "Qualified mortgages"
+    ],
+    "answerIndex": 0,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "hoepa-7085325-v76",
+    "law": "HOEPA",
+    "stem": "Check: For the test, HOEPA rules protect:",
+    "choices": [
+      "Reverse mortgages only",
+      "Qualified mortgages",
+      "High\u2011cost mortgages",
+      "Open\u2011end HELOCs only"
+    ],
+    "answerIndex": 2,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "hoepa-5025202-v77",
+    "law": "HOEPA",
+    "stem": "Heads up: What applies to HOEPA rules protect:",
+    "choices": [
+      "Open\u2011end HELOCs only",
+      "Reverse mortgages only",
+      "Qualified mortgages",
+      "High\u2011cost mortgages"
+    ],
+    "answerIndex": 3,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "trid-4576442-v78",
+    "law": "TRID",
+    "stem": "Scenario: Which statement is correct about Only a reasonable credit report fee may be collected before intent to proceed.",
+    "choices": [
+      "Only appraisal fee allowed",
+      "True",
+      "Any third-party fee allowed",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "Before intent to proceed, generally only a reasonable credit report fee can be collected."
+  },
+  {
+    "id": "trid-5442744-v79",
+    "law": "TRID",
+    "stem": "Tip: Exam check: Only a reasonable credit report fee may be collected before intent to proceed.",
+    "choices": [
+      "False",
+      "True",
+      "Only appraisal fee allowed",
+      "Any third-party fee allowed"
+    ],
+    "answerIndex": 1,
+    "explanation": "Before intent to proceed, generally only a reasonable credit report fee can be collected."
+  },
+  {
+    "id": "trid-5180069-v80",
+    "law": "TRID",
+    "stem": "Key fact: Under federal law, Only a reasonable credit report fee may be collected before intent to proceed.",
+    "choices": [
+      "True",
+      "False",
+      "Only appraisal fee allowed",
+      "Any third-party fee allowed"
+    ],
+    "answerIndex": 0,
+    "explanation": "Before intent to proceed, generally only a reasonable credit report fee can be collected."
+  },
+  {
+    "id": "trid-2948095-v81",
+    "law": "TRID",
+    "stem": "Note: Remember: Only a reasonable credit report fee may be collected before intent to proceed.",
+    "choices": [
+      "False",
+      "Any third-party fee allowed",
+      "Only appraisal fee allowed",
+      "True"
+    ],
+    "answerIndex": 3,
+    "explanation": "Before intent to proceed, generally only a reasonable credit report fee can be collected."
+  },
+  {
+    "id": "trid-4649526-v82",
+    "law": "TRID",
+    "stem": "Check: For the test, Only a reasonable credit report fee may be collected before intent to proceed.",
+    "choices": [
+      "False",
+      "True",
+      "Only appraisal fee allowed",
+      "Any third-party fee allowed"
+    ],
+    "answerIndex": 1,
+    "explanation": "Before intent to proceed, generally only a reasonable credit report fee can be collected."
+  },
+  {
+    "id": "trid-8883801-v83",
+    "law": "TRID",
+    "stem": "Heads up: What applies to Only a reasonable credit report fee may be collected before intent to proceed.",
+    "choices": [
+      "Only appraisal fee allowed",
+      "False",
+      "True",
+      "Any third-party fee allowed"
+    ],
+    "answerIndex": 2,
+    "explanation": "Before intent to proceed, generally only a reasonable credit report fee can be collected."
+  },
+  {
+    "id": "e\u2011sign-9711764-v84",
+    "law": "E\u2011SIGN",
+    "stem": "Scenario: Which statement is correct about Consumers must demonstrate ability to access electronic disclosures before e\u2011delivery.",
+    "choices": [
+      "Only for ARMs",
+      "False",
+      "True",
+      "Only if they opt out"
+    ],
+    "answerIndex": 2,
+    "explanation": "E\u2011SIGN requires consent that reasonably demonstrates access to electronic information."
+  },
+  {
+    "id": "e\u2011sign-1201766-v85",
+    "law": "E\u2011SIGN",
+    "stem": "Tip: Exam check: Consumers must demonstrate ability to access electronic disclosures before e\u2011delivery.",
+    "choices": [
+      "Only if they opt out",
+      "True",
+      "False",
+      "Only for ARMs"
+    ],
+    "answerIndex": 1,
+    "explanation": "E\u2011SIGN requires consent that reasonably demonstrates access to electronic information."
+  },
+  {
+    "id": "e\u2011sign-3314724-v86",
+    "law": "E\u2011SIGN",
+    "stem": "Key fact: Under federal law, Consumers must demonstrate ability to access electronic disclosures before e\u2011delivery.",
+    "choices": [
+      "Only for ARMs",
+      "Only if they opt out",
+      "True",
+      "False"
+    ],
+    "answerIndex": 2,
+    "explanation": "E\u2011SIGN requires consent that reasonably demonstrates access to electronic information."
+  },
+  {
+    "id": "e\u2011sign-8190141-v87",
+    "law": "E\u2011SIGN",
+    "stem": "Note: Remember: Consumers must demonstrate ability to access electronic disclosures before e\u2011delivery.",
+    "choices": [
+      "Only if they opt out",
+      "False",
+      "Only for ARMs",
+      "True"
+    ],
+    "answerIndex": 3,
+    "explanation": "E\u2011SIGN requires consent that reasonably demonstrates access to electronic information."
+  },
+  {
+    "id": "e\u2011sign-9138439-v88",
+    "law": "E\u2011SIGN",
+    "stem": "Check: For the test, Consumers must demonstrate ability to access electronic disclosures before e\u2011delivery.",
+    "choices": [
+      "True",
+      "Only for ARMs",
+      "Only if they opt out",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "E\u2011SIGN requires consent that reasonably demonstrates access to electronic information."
+  },
+  {
+    "id": "e\u2011sign-5709711-v89",
+    "law": "E\u2011SIGN",
+    "stem": "Heads up: What applies to Consumers must demonstrate ability to access electronic disclosures before e\u2011delivery.",
+    "choices": [
+      "False",
+      "Only for ARMs",
+      "True",
+      "Only if they opt out"
+    ],
+    "answerIndex": 2,
+    "explanation": "E\u2011SIGN requires consent that reasonably demonstrates access to electronic information."
+  },
+  {
+    "id": "fair housing-5383241-v90",
+    "law": "Fair Housing",
+    "stem": "Scenario: Which statement is correct about Steering based on protected class is illegal.",
+    "choices": [
+      "False",
+      "Allowed with disclosure",
+      "Only illegal for rentals",
+      "True"
+    ],
+    "answerIndex": 3,
+    "explanation": "Steering clients based on protected characteristics violates the Fair Housing Act."
+  },
+  {
+    "id": "fair housing-9711509-v91",
+    "law": "Fair Housing",
+    "stem": "Tip: Exam check: Steering based on protected class is illegal.",
+    "choices": [
+      "Allowed with disclosure",
+      "True",
+      "Only illegal for rentals",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "Steering clients based on protected characteristics violates the Fair Housing Act."
+  },
+  {
+    "id": "fair housing-4609336-v92",
+    "law": "Fair Housing",
+    "stem": "Key fact: Under federal law, Steering based on protected class is illegal.",
+    "choices": [
+      "Allowed with disclosure",
+      "Only illegal for rentals",
+      "True",
+      "False"
+    ],
+    "answerIndex": 2,
+    "explanation": "Steering clients based on protected characteristics violates the Fair Housing Act."
+  },
+  {
+    "id": "fair housing-9187867-v93",
+    "law": "Fair Housing",
+    "stem": "Note: Remember: Steering based on protected class is illegal.",
+    "choices": [
+      "Allowed with disclosure",
+      "True",
+      "Only illegal for rentals",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "Steering clients based on protected characteristics violates the Fair Housing Act."
+  },
+  {
+    "id": "fair housing-334456-v94",
+    "law": "Fair Housing",
+    "stem": "Check: For the test, Steering based on protected class is illegal.",
+    "choices": [
+      "True",
+      "Only illegal for rentals",
+      "False",
+      "Allowed with disclosure"
+    ],
+    "answerIndex": 0,
+    "explanation": "Steering clients based on protected characteristics violates the Fair Housing Act."
+  },
+  {
+    "id": "fair housing-8252039-v95",
+    "law": "Fair Housing",
+    "stem": "Heads up: What applies to Steering based on protected class is illegal.",
+    "choices": [
+      "Allowed with disclosure",
+      "Only illegal for rentals",
+      "True",
+      "False"
+    ],
+    "answerIndex": 2,
+    "explanation": "Steering clients based on protected characteristics violates the Fair Housing Act."
+  },
+  {
+    "id": "scn-6934738-v96",
+    "law": "TRID (Scenario)",
+    "stem": "Scenario: You issue a CD on Monday for a Friday closing. On Tuesday, APR increases beyond tolerance due to a rate change. Borrower received the CD on Monday. What must happen next?",
+    "choices": [
+      "Issue revised CD; no new wait",
+      "Issue revised CD and wait new 3 business days",
+      "Issue revised LE only",
+      "Cancel and re-apply"
+    ],
+    "answerIndex": 1,
+    "explanation": "A new 3\u2011business\u2011day waiting period is required when APR becomes inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "scn-5458101-v97",
+    "law": "TRID (Scenario)",
+    "stem": "Tip: Borrower gives name, income, SSN, property address, and estimated value on Monday; loan amount on Wednesday. By when must the LE be delivered or mailed?",
+    "choices": [
+      "By end of Monday",
+      "By end of Wednesday",
+      "Within 3 business days of receiving all six elements",
+      "Only 3 days before closing"
+    ],
+    "answerIndex": 2,
+    "explanation": "The LE is due within 3 specific business days after all six application elements are received."
+  },
+  {
+    "id": "scn-2124063-v98",
+    "law": "RESPA (Scenario)",
+    "stem": "Key fact: Your company owns part of a title agency. MLO refers the borrower there. What is required?",
+    "choices": [
+      "Nothing if rates are competitive",
+      "Provide AfBA disclosure at or before referral",
+      "Disclose at closing only",
+      "Give a credit instead of disclosing"
+    ],
+    "answerIndex": 1,
+    "explanation": "RESPA requires an AfBA disclosure at or before the time of referral when there is an ownership interest."
+  },
+  {
+    "id": "scn-4040131-v99",
+    "law": "ECOA (Scenario)",
+    "stem": "Note: Completed application is denied on underwriting grounds. When must the adverse action notice be provided?",
+    "choices": [
+      "10 calendar days",
+      "30 calendar days",
+      "45 calendar days",
+      "60 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg B requires notification within 30 days after receiving a completed application."
+  },
+  {
+    "id": "scn-7705746-v100",
+    "law": "TILA (Scenario)",
+    "stem": "Check: Two owners refinance their principal dwelling (not a purchase). How many Notice of Right to Cancel copies should each owner receive?",
+    "choices": [
+      "One copy each",
+      "Two copies each",
+      "Three copies each",
+      "None"
+    ],
+    "answerIndex": 1,
+    "explanation": "For rescindable transactions, each owner typically receives two copies of the notice."
+  },
+  {
+    "id": "scn-7374261-v101",
+    "law": "HMDA (Scenario)",
+    "stem": "Heads up: In\u2011person app: applicant declines to provide demographics. What should the MLO do?",
+    "choices": [
+      "Do not collect to avoid bias",
+      "Collect by visual observation or surname",
+      "Collect after closing",
+      "Mail a form later"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg C requires visual observation or surname for in\u2011person applications when the applicant declines."
+  },
+  {
+    "id": "scn-5787157-v102",
+    "law": "HPML (Scenario)",
+    "stem": "Scenario: Owner\u2011occupied, first\u2011lien HPML purchase. Which is required?",
+    "choices": [
+      "Escrow for taxes/insurance for a set period",
+      "No escrow ever",
+      "Negative amortization allowed",
+      "Waive ATR if DTI < 43%"
+    ],
+    "answerIndex": 0,
+    "explanation": "HPMLs require escrow accounts for a period (with exceptions) and other protections."
+  },
+  {
+    "id": "scn-3645819-v103",
+    "law": "RESPA (Scenario)",
+    "stem": "Tip: Loan servicing will transfer on 6/15. What\u2019s the timing requirement for the notice?",
+    "choices": [
+      "At least 15 days before effective date",
+      "On the day of transfer",
+      "90 days before first payment",
+      "No notice is required"
+    ],
+    "answerIndex": 0,
+    "explanation": "Combined transfer notices include advance timing\u2014commonly 15 days before the effective date\u2014from the old servicer."
+  },
+  {
+    "id": "trid-1831485-v104",
+    "law": "TRID",
+    "stem": "Key fact: Which statement is correct about When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 7 business days before closing",
+      "Within 1 business day",
+      "Within 3 business days",
+      "At least 3 days before closing"
+    ],
+    "answerIndex": 2,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-1690207-v105",
+    "law": "TRID",
+    "stem": "Note: Exam check: When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "Within 1 business day",
+      "At least 3 days before closing",
+      "At least 7 business days before closing",
+      "Within 3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-3613523-v106",
+    "law": "TRID",
+    "stem": "Check: Under federal law, When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "Within 1 business day",
+      "Within 3 business days",
+      "At least 7 business days before closing",
+      "At least 3 days before closing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-8236402-v107",
+    "law": "TRID",
+    "stem": "Heads up: Remember: When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 7 business days before closing",
+      "At least 3 days before closing",
+      "Within 3 business days",
+      "Within 1 business day"
+    ],
+    "answerIndex": 2,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-7276287-v108",
+    "law": "TRID",
+    "stem": "Scenario: For the test, When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 3 days before closing",
+      "Within 3 business days",
+      "Within 1 business day",
+      "At least 7 business days before closing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-5793701-v109",
+    "law": "TRID",
+    "stem": "Tip: What applies to When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 3 days before closing",
+      "At least 7 business days before closing",
+      "Within 3 business days",
+      "Within 1 business day"
+    ],
+    "answerIndex": 2,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-133413-v110",
+    "law": "TRID",
+    "stem": "Key fact: Which statement is correct about How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "1 business day",
+      "No timing rule",
+      "7 calendar days",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-1461634-v111",
+    "law": "TRID",
+    "stem": "Note: Exam check: How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "No timing rule",
+      "3 business days",
+      "7 calendar days",
+      "1 business day"
+    ],
+    "answerIndex": 1,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-1432157-v112",
+    "law": "TRID",
+    "stem": "Check: Under federal law, How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "1 business day",
+      "7 calendar days",
+      "3 business days",
+      "No timing rule"
+    ],
+    "answerIndex": 2,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-3017137-v113",
+    "law": "TRID",
+    "stem": "Heads up: Remember: How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "1 business day",
+      "No timing rule",
+      "7 calendar days",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-6521637-v114",
+    "law": "TRID",
+    "stem": "Scenario: For the test, How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "No timing rule",
+      "3 business days",
+      "1 business day",
+      "7 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-1297472-v115",
+    "law": "TRID",
+    "stem": "Tip: What applies to How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "No timing rule",
+      "1 business day",
+      "7 calendar days",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-9145868-v116",
+    "law": "TRID",
+    "stem": "Key fact: Which statement is correct about Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "Change in insurance carrier",
+      "Borrower name typo",
+      "APR becomes inaccurate beyond tolerance",
+      "Seller credit correction"
+    ],
+    "answerIndex": 2,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-2848775-v117",
+    "law": "TRID",
+    "stem": "Note: Exam check: Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "Seller credit correction",
+      "Change in insurance carrier",
+      "APR becomes inaccurate beyond tolerance",
+      "Borrower name typo"
+    ],
+    "answerIndex": 2,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-3323135-v118",
+    "law": "TRID",
+    "stem": "Check: Under federal law, Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "Seller credit correction",
+      "Change in insurance carrier",
+      "Borrower name typo",
+      "APR becomes inaccurate beyond tolerance"
+    ],
+    "answerIndex": 3,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-7485845-v119",
+    "law": "TRID",
+    "stem": "Heads up: Remember: Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "APR becomes inaccurate beyond tolerance",
+      "Seller credit correction",
+      "Borrower name typo",
+      "Change in insurance carrier"
+    ],
+    "answerIndex": 0,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-7861405-v120",
+    "law": "TRID",
+    "stem": "Scenario: For the test, Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "APR becomes inaccurate beyond tolerance",
+      "Change in insurance carrier",
+      "Seller credit correction",
+      "Borrower name typo"
+    ],
+    "answerIndex": 0,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-4950710-v121",
+    "law": "TRID",
+    "stem": "Tip: What applies to Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "Change in insurance carrier",
+      "APR becomes inaccurate beyond tolerance",
+      "Seller credit correction",
+      "Borrower name typo"
+    ],
+    "answerIndex": 1,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "respa-3044180-v122",
+    "law": "RESPA",
+    "stem": "Key fact: Which statement is correct about What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Discrimination in credit",
+      "Kickbacks and unearned fees for referrals",
+      "Negative amortization",
+      "Prepayment penalties"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-4585829-v123",
+    "law": "RESPA",
+    "stem": "Note: Exam check: What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Discrimination in credit",
+      "Prepayment penalties",
+      "Negative amortization",
+      "Kickbacks and unearned fees for referrals"
+    ],
+    "answerIndex": 3,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-8133125-v124",
+    "law": "RESPA",
+    "stem": "Check: Under federal law, What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Kickbacks and unearned fees for referrals",
+      "Negative amortization",
+      "Prepayment penalties",
+      "Discrimination in credit"
+    ],
+    "answerIndex": 0,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-8516553-v125",
+    "law": "RESPA",
+    "stem": "Heads up: Remember: What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Prepayment penalties",
+      "Kickbacks and unearned fees for referrals",
+      "Discrimination in credit",
+      "Negative amortization"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-9427859-v126",
+    "law": "RESPA",
+    "stem": "Scenario: For the test, What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Discrimination in credit",
+      "Prepayment penalties",
+      "Negative amortization",
+      "Kickbacks and unearned fees for referrals"
+    ],
+    "answerIndex": 3,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-3220916-v127",
+    "law": "RESPA",
+    "stem": "Tip: What applies to What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Negative amortization",
+      "Kickbacks and unearned fees for referrals",
+      "Discrimination in credit",
+      "Prepayment penalties"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "ecoa-2445415-v128",
+    "law": "ECOA",
+    "stem": "Key fact: Which statement is correct about Adverse action notice for a completed application is due within:",
+    "choices": [
+      "10 calendar days",
+      "30 calendar days",
+      "3 business days",
+      "60 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "ecoa-6860239-v129",
+    "law": "ECOA",
+    "stem": "Note: Exam check: Adverse action notice for a completed application is due within:",
+    "choices": [
+      "60 calendar days",
+      "3 business days",
+      "10 calendar days",
+      "30 calendar days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "ecoa-2227945-v130",
+    "law": "ECOA",
+    "stem": "Check: Under federal law, Adverse action notice for a completed application is due within:",
+    "choices": [
+      "30 calendar days",
+      "3 business days",
+      "60 calendar days",
+      "10 calendar days"
+    ],
+    "answerIndex": 0,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "ecoa-6800656-v131",
+    "law": "ECOA",
+    "stem": "Heads up: Remember: Adverse action notice for a completed application is due within:",
+    "choices": [
+      "30 calendar days",
+      "3 business days",
+      "10 calendar days",
+      "60 calendar days"
+    ],
+    "answerIndex": 0,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "ecoa-1309584-v132",
+    "law": "ECOA",
+    "stem": "Scenario: For the test, Adverse action notice for a completed application is due within:",
+    "choices": [
+      "10 calendar days",
+      "3 business days",
+      "60 calendar days",
+      "30 calendar days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "ecoa-3109370-v133",
+    "law": "ECOA",
+    "stem": "Tip: What applies to Adverse action notice for a completed application is due within:",
+    "choices": [
+      "3 business days",
+      "30 calendar days",
+      "10 calendar days",
+      "60 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "hmda-3760666-v134",
+    "law": "HMDA",
+    "stem": "Key fact: Which statement is correct about What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Enforce do\u2011not\u2011call rules",
+      "Set interest rates",
+      "Verify escrow cushions",
+      "Report mortgage data to identify lending patterns"
+    ],
+    "answerIndex": 3,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "hmda-1932511-v135",
+    "law": "HMDA",
+    "stem": "Note: Exam check: What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Report mortgage data to identify lending patterns",
+      "Verify escrow cushions",
+      "Set interest rates",
+      "Enforce do\u2011not\u2011call rules"
+    ],
+    "answerIndex": 0,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "hmda-8790234-v136",
+    "law": "HMDA",
+    "stem": "Check: Under federal law, What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Enforce do\u2011not\u2011call rules",
+      "Set interest rates",
+      "Report mortgage data to identify lending patterns",
+      "Verify escrow cushions"
+    ],
+    "answerIndex": 2,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "hmda-1500169-v137",
+    "law": "HMDA",
+    "stem": "Heads up: Remember: What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Set interest rates",
+      "Enforce do\u2011not\u2011call rules",
+      "Report mortgage data to identify lending patterns",
+      "Verify escrow cushions"
+    ],
+    "answerIndex": 2,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "hmda-3753414-v138",
+    "law": "HMDA",
+    "stem": "Scenario: For the test, What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Set interest rates",
+      "Verify escrow cushions",
+      "Report mortgage data to identify lending patterns",
+      "Enforce do\u2011not\u2011call rules"
+    ],
+    "answerIndex": 2,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "hmda-1994835-v139",
+    "law": "HMDA",
+    "stem": "Tip: What applies to What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Set interest rates",
+      "Enforce do\u2011not\u2011call rules",
+      "Report mortgage data to identify lending patterns",
+      "Verify escrow cushions"
+    ],
+    "answerIndex": 2,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "tila-4284604-v140",
+    "law": "TILA",
+    "stem": "Key fact: Which statement is correct about What does APR represent?",
+    "choices": [
+      "Yearly cost of credit including certain fees",
+      "Total finance charge in dollars",
+      "Note rate only",
+      "Discount points only"
+    ],
+    "answerIndex": 0,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "tila-1440742-v141",
+    "law": "TILA",
+    "stem": "Note: Exam check: What does APR represent?",
+    "choices": [
+      "Total finance charge in dollars",
+      "Note rate only",
+      "Discount points only",
+      "Yearly cost of credit including certain fees"
+    ],
+    "answerIndex": 3,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "tila-2585699-v142",
+    "law": "TILA",
+    "stem": "Check: Under federal law, What does APR represent?",
+    "choices": [
+      "Yearly cost of credit including certain fees",
+      "Note rate only",
+      "Total finance charge in dollars",
+      "Discount points only"
+    ],
+    "answerIndex": 0,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "tila-8144053-v143",
+    "law": "TILA",
+    "stem": "Heads up: Remember: What does APR represent?",
+    "choices": [
+      "Yearly cost of credit including certain fees",
+      "Total finance charge in dollars",
+      "Discount points only",
+      "Note rate only"
+    ],
+    "answerIndex": 0,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "tila-8920999-v144",
+    "law": "TILA",
+    "stem": "Scenario: For the test, What does APR represent?",
+    "choices": [
+      "Yearly cost of credit including certain fees",
+      "Total finance charge in dollars",
+      "Note rate only",
+      "Discount points only"
+    ],
+    "answerIndex": 0,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "tila-2257313-v145",
+    "law": "TILA",
+    "stem": "Tip: What applies to What does APR represent?",
+    "choices": [
+      "Discount points only",
+      "Total finance charge in dollars",
+      "Yearly cost of credit including certain fees",
+      "Note rate only"
+    ],
+    "answerIndex": 2,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "tila-2267364-v146",
+    "law": "TILA",
+    "stem": "Key fact: Which statement is correct about How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "No rescission",
+      "15 business days",
+      "3 business days",
+      "7 calendar days"
+    ],
+    "answerIndex": 2,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "tila-2118127-v147",
+    "law": "TILA",
+    "stem": "Note: Exam check: How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "15 business days",
+      "No rescission",
+      "3 business days",
+      "7 calendar days"
+    ],
+    "answerIndex": 2,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "tila-8262979-v148",
+    "law": "TILA",
+    "stem": "Check: Under federal law, How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "3 business days",
+      "15 business days",
+      "No rescission",
+      "7 calendar days"
+    ],
+    "answerIndex": 0,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "tila-1108681-v149",
+    "law": "TILA",
+    "stem": "Heads up: Remember: How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "15 business days",
+      "7 calendar days",
+      "No rescission",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "tila-2258958-v150",
+    "law": "TILA",
+    "stem": "Scenario: For the test, How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "3 business days",
+      "7 calendar days",
+      "No rescission",
+      "15 business days"
+    ],
+    "answerIndex": 0,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "tila-4056691-v151",
+    "law": "TILA",
+    "stem": "Tip: What applies to How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "No rescission",
+      "3 business days",
+      "15 business days",
+      "7 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "glba-7761038-v152",
+    "law": "GLBA",
+    "stem": "Key fact: Which statement is correct about GLBA requires institutions to:",
+    "choices": [
+      "Provide privacy notices and safeguard customer information",
+      "Publish rates weekly",
+      "Offer ARMs only",
+      "Submit HMDA quarterly"
+    ],
+    "answerIndex": 0,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "glba-5299609-v153",
+    "law": "GLBA",
+    "stem": "Note: Exam check: GLBA requires institutions to:",
+    "choices": [
+      "Provide privacy notices and safeguard customer information",
+      "Offer ARMs only",
+      "Publish rates weekly",
+      "Submit HMDA quarterly"
+    ],
+    "answerIndex": 0,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "glba-5985613-v154",
+    "law": "GLBA",
+    "stem": "Check: Under federal law, GLBA requires institutions to:",
+    "choices": [
+      "Submit HMDA quarterly",
+      "Offer ARMs only",
+      "Publish rates weekly",
+      "Provide privacy notices and safeguard customer information"
+    ],
+    "answerIndex": 3,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "glba-9642519-v155",
+    "law": "GLBA",
+    "stem": "Heads up: Remember: GLBA requires institutions to:",
+    "choices": [
+      "Publish rates weekly",
+      "Offer ARMs only",
+      "Submit HMDA quarterly",
+      "Provide privacy notices and safeguard customer information"
+    ],
+    "answerIndex": 3,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "glba-9528109-v156",
+    "law": "GLBA",
+    "stem": "Scenario: For the test, GLBA requires institutions to:",
+    "choices": [
+      "Offer ARMs only",
+      "Provide privacy notices and safeguard customer information",
+      "Submit HMDA quarterly",
+      "Publish rates weekly"
+    ],
+    "answerIndex": 1,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "glba-3833783-v157",
+    "law": "GLBA",
+    "stem": "Tip: What applies to GLBA requires institutions to:",
+    "choices": [
+      "Offer ARMs only",
+      "Submit HMDA quarterly",
+      "Publish rates weekly",
+      "Provide privacy notices and safeguard customer information"
+    ],
+    "answerIndex": 3,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "patriot-3209410-v158",
+    "law": "PATRIOT",
+    "stem": "Key fact: Which statement is correct about CIP primarily requires lenders to:",
+    "choices": [
+      "Set points and fees limits",
+      "Disclose AfBA",
+      "Provide credit score disclosure",
+      "Verify identity of applicants to deter money laundering"
+    ],
+    "answerIndex": 3,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "patriot-9560163-v159",
+    "law": "PATRIOT",
+    "stem": "Note: Exam check: CIP primarily requires lenders to:",
+    "choices": [
+      "Disclose AfBA",
+      "Provide credit score disclosure",
+      "Set points and fees limits",
+      "Verify identity of applicants to deter money laundering"
+    ],
+    "answerIndex": 3,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "patriot-4036152-v160",
+    "law": "PATRIOT",
+    "stem": "Check: Under federal law, CIP primarily requires lenders to:",
+    "choices": [
+      "Disclose AfBA",
+      "Set points and fees limits",
+      "Provide credit score disclosure",
+      "Verify identity of applicants to deter money laundering"
+    ],
+    "answerIndex": 3,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "patriot-6486894-v161",
+    "law": "PATRIOT",
+    "stem": "Heads up: Remember: CIP primarily requires lenders to:",
+    "choices": [
+      "Verify identity of applicants to deter money laundering",
+      "Provide credit score disclosure",
+      "Disclose AfBA",
+      "Set points and fees limits"
+    ],
+    "answerIndex": 0,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "patriot-7519381-v162",
+    "law": "PATRIOT",
+    "stem": "Scenario: For the test, CIP primarily requires lenders to:",
+    "choices": [
+      "Verify identity of applicants to deter money laundering",
+      "Set points and fees limits",
+      "Provide credit score disclosure",
+      "Disclose AfBA"
+    ],
+    "answerIndex": 0,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "patriot-8911610-v163",
+    "law": "PATRIOT",
+    "stem": "Tip: What applies to CIP primarily requires lenders to:",
+    "choices": [
+      "Set points and fees limits",
+      "Disclose AfBA",
+      "Verify identity of applicants to deter money laundering",
+      "Provide credit score disclosure"
+    ],
+    "answerIndex": 2,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "map-8517049-v164",
+    "law": "MAP",
+    "stem": "Key fact: Which statement is correct about Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "Misrepresentations in mortgage advertising",
+      "ARM adjustments",
+      "Sharing NPPI with affiliates",
+      "Servicing transfers"
+    ],
+    "answerIndex": 0,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "map-3636948-v165",
+    "law": "MAP",
+    "stem": "Note: Exam check: Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "ARM adjustments",
+      "Misrepresentations in mortgage advertising",
+      "Sharing NPPI with affiliates",
+      "Servicing transfers"
+    ],
+    "answerIndex": 1,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "map-8028673-v166",
+    "law": "MAP",
+    "stem": "Check: Under federal law, Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "ARM adjustments",
+      "Servicing transfers",
+      "Misrepresentations in mortgage advertising",
+      "Sharing NPPI with affiliates"
+    ],
+    "answerIndex": 2,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "map-800779-v167",
+    "law": "MAP",
+    "stem": "Heads up: Remember: Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "Servicing transfers",
+      "Misrepresentations in mortgage advertising",
+      "Sharing NPPI with affiliates",
+      "ARM adjustments"
+    ],
+    "answerIndex": 1,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "map-511980-v168",
+    "law": "MAP",
+    "stem": "Scenario: For the test, Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "ARM adjustments",
+      "Sharing NPPI with affiliates",
+      "Servicing transfers",
+      "Misrepresentations in mortgage advertising"
+    ],
+    "answerIndex": 3,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "map-2584778-v169",
+    "law": "MAP",
+    "stem": "Tip: What applies to Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "Servicing transfers",
+      "Misrepresentations in mortgage advertising",
+      "ARM adjustments",
+      "Sharing NPPI with affiliates"
+    ],
+    "answerIndex": 1,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "hpml-5106472-v170",
+    "law": "HPML",
+    "stem": "Key fact: Which statement is correct about HPML rules commonly require:",
+    "choices": [
+      "Negative amortization",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Prepayment penalties on all loans",
+      "Waiver of ATR"
+    ],
+    "answerIndex": 1,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "hpml-6940453-v171",
+    "law": "HPML",
+    "stem": "Note: Exam check: HPML rules commonly require:",
+    "choices": [
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Negative amortization",
+      "Prepayment penalties on all loans",
+      "Waiver of ATR"
+    ],
+    "answerIndex": 0,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "hpml-399306-v172",
+    "law": "HPML",
+    "stem": "Check: Under federal law, HPML rules commonly require:",
+    "choices": [
+      "Waiver of ATR",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Prepayment penalties on all loans",
+      "Negative amortization"
+    ],
+    "answerIndex": 1,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "hpml-2483899-v173",
+    "law": "HPML",
+    "stem": "Heads up: Remember: HPML rules commonly require:",
+    "choices": [
+      "Negative amortization",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Prepayment penalties on all loans",
+      "Waiver of ATR"
+    ],
+    "answerIndex": 1,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "hpml-9006181-v174",
+    "law": "HPML",
+    "stem": "Scenario: For the test, HPML rules commonly require:",
+    "choices": [
+      "Waiver of ATR",
+      "Prepayment penalties on all loans",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Negative amortization"
+    ],
+    "answerIndex": 2,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "hpml-9362685-v175",
+    "law": "HPML",
+    "stem": "Tip: What applies to HPML rules commonly require:",
+    "choices": [
+      "Waiver of ATR",
+      "Prepayment penalties on all loans",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Negative amortization"
+    ],
+    "answerIndex": 2,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "hoepa-4512073-v176",
+    "law": "HOEPA",
+    "stem": "Key fact: Which statement is correct about HOEPA rules protect:",
+    "choices": [
+      "Reverse mortgages only",
+      "High\u2011cost mortgages",
+      "Qualified mortgages",
+      "Open\u2011end HELOCs only"
+    ],
+    "answerIndex": 1,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "hoepa-9141169-v177",
+    "law": "HOEPA",
+    "stem": "Note: Exam check: HOEPA rules protect:",
+    "choices": [
+      "Qualified mortgages",
+      "Open\u2011end HELOCs only",
+      "Reverse mortgages only",
+      "High\u2011cost mortgages"
+    ],
+    "answerIndex": 3,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "hoepa-3219884-v178",
+    "law": "HOEPA",
+    "stem": "Check: Under federal law, HOEPA rules protect:",
+    "choices": [
+      "Qualified mortgages",
+      "Reverse mortgages only",
+      "High\u2011cost mortgages",
+      "Open\u2011end HELOCs only"
+    ],
+    "answerIndex": 2,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "hoepa-8290781-v179",
+    "law": "HOEPA",
+    "stem": "Heads up: Remember: HOEPA rules protect:",
+    "choices": [
+      "High\u2011cost mortgages",
+      "Reverse mortgages only",
+      "Open\u2011end HELOCs only",
+      "Qualified mortgages"
+    ],
+    "answerIndex": 0,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "hoepa-7085325-v180",
+    "law": "HOEPA",
+    "stem": "Scenario: For the test, HOEPA rules protect:",
+    "choices": [
+      "Reverse mortgages only",
+      "Qualified mortgages",
+      "High\u2011cost mortgages",
+      "Open\u2011end HELOCs only"
+    ],
+    "answerIndex": 2,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "hoepa-5025202-v181",
+    "law": "HOEPA",
+    "stem": "Tip: What applies to HOEPA rules protect:",
+    "choices": [
+      "Open\u2011end HELOCs only",
+      "Reverse mortgages only",
+      "Qualified mortgages",
+      "High\u2011cost mortgages"
+    ],
+    "answerIndex": 3,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "trid-4576442-v182",
+    "law": "TRID",
+    "stem": "Key fact: Which statement is correct about Only a reasonable credit report fee may be collected before intent to proceed.",
+    "choices": [
+      "Only appraisal fee allowed",
+      "True",
+      "Any third-party fee allowed",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "Before intent to proceed, generally only a reasonable credit report fee can be collected."
+  },
+  {
+    "id": "trid-5442744-v183",
+    "law": "TRID",
+    "stem": "Note: Exam check: Only a reasonable credit report fee may be collected before intent to proceed.",
+    "choices": [
+      "False",
+      "True",
+      "Only appraisal fee allowed",
+      "Any third-party fee allowed"
+    ],
+    "answerIndex": 1,
+    "explanation": "Before intent to proceed, generally only a reasonable credit report fee can be collected."
+  },
+  {
+    "id": "trid-5180069-v184",
+    "law": "TRID",
+    "stem": "Check: Under federal law, Only a reasonable credit report fee may be collected before intent to proceed.",
+    "choices": [
+      "True",
+      "False",
+      "Only appraisal fee allowed",
+      "Any third-party fee allowed"
+    ],
+    "answerIndex": 0,
+    "explanation": "Before intent to proceed, generally only a reasonable credit report fee can be collected."
+  },
+  {
+    "id": "trid-2948095-v185",
+    "law": "TRID",
+    "stem": "Heads up: Remember: Only a reasonable credit report fee may be collected before intent to proceed.",
+    "choices": [
+      "False",
+      "Any third-party fee allowed",
+      "Only appraisal fee allowed",
+      "True"
+    ],
+    "answerIndex": 3,
+    "explanation": "Before intent to proceed, generally only a reasonable credit report fee can be collected."
+  },
+  {
+    "id": "trid-4649526-v186",
+    "law": "TRID",
+    "stem": "Scenario: For the test, Only a reasonable credit report fee may be collected before intent to proceed.",
+    "choices": [
+      "False",
+      "True",
+      "Only appraisal fee allowed",
+      "Any third-party fee allowed"
+    ],
+    "answerIndex": 1,
+    "explanation": "Before intent to proceed, generally only a reasonable credit report fee can be collected."
+  },
+  {
+    "id": "trid-8883801-v187",
+    "law": "TRID",
+    "stem": "Tip: What applies to Only a reasonable credit report fee may be collected before intent to proceed.",
+    "choices": [
+      "Only appraisal fee allowed",
+      "False",
+      "True",
+      "Any third-party fee allowed"
+    ],
+    "answerIndex": 2,
+    "explanation": "Before intent to proceed, generally only a reasonable credit report fee can be collected."
+  },
+  {
+    "id": "e\u2011sign-9711764-v188",
+    "law": "E\u2011SIGN",
+    "stem": "Key fact: Which statement is correct about Consumers must demonstrate ability to access electronic disclosures before e\u2011delivery.",
+    "choices": [
+      "Only for ARMs",
+      "False",
+      "True",
+      "Only if they opt out"
+    ],
+    "answerIndex": 2,
+    "explanation": "E\u2011SIGN requires consent that reasonably demonstrates access to electronic information."
+  },
+  {
+    "id": "e\u2011sign-1201766-v189",
+    "law": "E\u2011SIGN",
+    "stem": "Note: Exam check: Consumers must demonstrate ability to access electronic disclosures before e\u2011delivery.",
+    "choices": [
+      "Only if they opt out",
+      "True",
+      "False",
+      "Only for ARMs"
+    ],
+    "answerIndex": 1,
+    "explanation": "E\u2011SIGN requires consent that reasonably demonstrates access to electronic information."
+  },
+  {
+    "id": "e\u2011sign-3314724-v190",
+    "law": "E\u2011SIGN",
+    "stem": "Check: Under federal law, Consumers must demonstrate ability to access electronic disclosures before e\u2011delivery.",
+    "choices": [
+      "Only for ARMs",
+      "Only if they opt out",
+      "True",
+      "False"
+    ],
+    "answerIndex": 2,
+    "explanation": "E\u2011SIGN requires consent that reasonably demonstrates access to electronic information."
+  },
+  {
+    "id": "e\u2011sign-8190141-v191",
+    "law": "E\u2011SIGN",
+    "stem": "Heads up: Remember: Consumers must demonstrate ability to access electronic disclosures before e\u2011delivery.",
+    "choices": [
+      "Only if they opt out",
+      "False",
+      "Only for ARMs",
+      "True"
+    ],
+    "answerIndex": 3,
+    "explanation": "E\u2011SIGN requires consent that reasonably demonstrates access to electronic information."
+  },
+  {
+    "id": "e\u2011sign-9138439-v192",
+    "law": "E\u2011SIGN",
+    "stem": "Scenario: For the test, Consumers must demonstrate ability to access electronic disclosures before e\u2011delivery.",
+    "choices": [
+      "True",
+      "Only for ARMs",
+      "Only if they opt out",
+      "False"
+    ],
+    "answerIndex": 0,
+    "explanation": "E\u2011SIGN requires consent that reasonably demonstrates access to electronic information."
+  },
+  {
+    "id": "e\u2011sign-5709711-v193",
+    "law": "E\u2011SIGN",
+    "stem": "Tip: What applies to Consumers must demonstrate ability to access electronic disclosures before e\u2011delivery.",
+    "choices": [
+      "False",
+      "Only for ARMs",
+      "True",
+      "Only if they opt out"
+    ],
+    "answerIndex": 2,
+    "explanation": "E\u2011SIGN requires consent that reasonably demonstrates access to electronic information."
+  },
+  {
+    "id": "fair housing-5383241-v194",
+    "law": "Fair Housing",
+    "stem": "Key fact: Which statement is correct about Steering based on protected class is illegal.",
+    "choices": [
+      "False",
+      "Allowed with disclosure",
+      "Only illegal for rentals",
+      "True"
+    ],
+    "answerIndex": 3,
+    "explanation": "Steering clients based on protected characteristics violates the Fair Housing Act."
+  },
+  {
+    "id": "fair housing-9711509-v195",
+    "law": "Fair Housing",
+    "stem": "Note: Exam check: Steering based on protected class is illegal.",
+    "choices": [
+      "Allowed with disclosure",
+      "True",
+      "Only illegal for rentals",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "Steering clients based on protected characteristics violates the Fair Housing Act."
+  },
+  {
+    "id": "fair housing-4609336-v196",
+    "law": "Fair Housing",
+    "stem": "Check: Under federal law, Steering based on protected class is illegal.",
+    "choices": [
+      "Allowed with disclosure",
+      "Only illegal for rentals",
+      "True",
+      "False"
+    ],
+    "answerIndex": 2,
+    "explanation": "Steering clients based on protected characteristics violates the Fair Housing Act."
+  },
+  {
+    "id": "fair housing-9187867-v197",
+    "law": "Fair Housing",
+    "stem": "Heads up: Remember: Steering based on protected class is illegal.",
+    "choices": [
+      "Allowed with disclosure",
+      "True",
+      "Only illegal for rentals",
+      "False"
+    ],
+    "answerIndex": 1,
+    "explanation": "Steering clients based on protected characteristics violates the Fair Housing Act."
+  },
+  {
+    "id": "fair housing-334456-v198",
+    "law": "Fair Housing",
+    "stem": "Scenario: For the test, Steering based on protected class is illegal.",
+    "choices": [
+      "True",
+      "Only illegal for rentals",
+      "False",
+      "Allowed with disclosure"
+    ],
+    "answerIndex": 0,
+    "explanation": "Steering clients based on protected characteristics violates the Fair Housing Act."
+  },
+  {
+    "id": "fair housing-8252039-v199",
+    "law": "Fair Housing",
+    "stem": "Tip: What applies to Steering based on protected class is illegal.",
+    "choices": [
+      "Allowed with disclosure",
+      "Only illegal for rentals",
+      "True",
+      "False"
+    ],
+    "answerIndex": 2,
+    "explanation": "Steering clients based on protected characteristics violates the Fair Housing Act."
+  },
+  {
+    "id": "scn-6934738-v200",
+    "law": "TRID (Scenario)",
+    "stem": "Key fact: You issue a CD on Monday for a Friday closing. On Tuesday, APR increases beyond tolerance due to a rate change. Borrower received the CD on Monday. What must happen next?",
+    "choices": [
+      "Issue revised CD; no new wait",
+      "Issue revised CD and wait new 3 business days",
+      "Issue revised LE only",
+      "Cancel and re-apply"
+    ],
+    "answerIndex": 1,
+    "explanation": "A new 3\u2011business\u2011day waiting period is required when APR becomes inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "scn-5458101-v201",
+    "law": "TRID (Scenario)",
+    "stem": "Note: Borrower gives name, income, SSN, property address, and estimated value on Monday; loan amount on Wednesday. By when must the LE be delivered or mailed?",
+    "choices": [
+      "By end of Monday",
+      "By end of Wednesday",
+      "Within 3 business days of receiving all six elements",
+      "Only 3 days before closing"
+    ],
+    "answerIndex": 2,
+    "explanation": "The LE is due within 3 specific business days after all six application elements are received."
+  },
+  {
+    "id": "scn-2124063-v202",
+    "law": "RESPA (Scenario)",
+    "stem": "Check: Your company owns part of a title agency. MLO refers the borrower there. What is required?",
+    "choices": [
+      "Nothing if rates are competitive",
+      "Provide AfBA disclosure at or before referral",
+      "Disclose at closing only",
+      "Give a credit instead of disclosing"
+    ],
+    "answerIndex": 1,
+    "explanation": "RESPA requires an AfBA disclosure at or before the time of referral when there is an ownership interest."
+  },
+  {
+    "id": "scn-4040131-v203",
+    "law": "ECOA (Scenario)",
+    "stem": "Heads up: Completed application is denied on underwriting grounds. When must the adverse action notice be provided?",
+    "choices": [
+      "10 calendar days",
+      "30 calendar days",
+      "45 calendar days",
+      "60 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg B requires notification within 30 days after receiving a completed application."
+  },
+  {
+    "id": "scn-7705746-v204",
+    "law": "TILA (Scenario)",
+    "stem": "Scenario: Two owners refinance their principal dwelling (not a purchase). How many Notice of Right to Cancel copies should each owner receive?",
+    "choices": [
+      "One copy each",
+      "Two copies each",
+      "Three copies each",
+      "None"
+    ],
+    "answerIndex": 1,
+    "explanation": "For rescindable transactions, each owner typically receives two copies of the notice."
+  },
+  {
+    "id": "scn-7374261-v205",
+    "law": "HMDA (Scenario)",
+    "stem": "Tip: In\u2011person app: applicant declines to provide demographics. What should the MLO do?",
+    "choices": [
+      "Do not collect to avoid bias",
+      "Collect by visual observation or surname",
+      "Collect after closing",
+      "Mail a form later"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg C requires visual observation or surname for in\u2011person applications when the applicant declines."
+  },
+  {
+    "id": "scn-5787157-v206",
+    "law": "HPML (Scenario)",
+    "stem": "Key fact: Owner\u2011occupied, first\u2011lien HPML purchase. Which is required?",
+    "choices": [
+      "Escrow for taxes/insurance for a set period",
+      "No escrow ever",
+      "Negative amortization allowed",
+      "Waive ATR if DTI < 43%"
+    ],
+    "answerIndex": 0,
+    "explanation": "HPMLs require escrow accounts for a period (with exceptions) and other protections."
+  },
+  {
+    "id": "scn-3645819-v207",
+    "law": "RESPA (Scenario)",
+    "stem": "Note: Loan servicing will transfer on 6/15. What\u2019s the timing requirement for the notice?",
+    "choices": [
+      "At least 15 days before effective date",
+      "On the day of transfer",
+      "90 days before first payment",
+      "No notice is required"
+    ],
+    "answerIndex": 0,
+    "explanation": "Combined transfer notices include advance timing\u2014commonly 15 days before the effective date\u2014from the old servicer."
+  },
+  {
+    "id": "trid-1831485-v208",
+    "law": "TRID",
+    "stem": "Check: Which statement is correct about When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 7 business days before closing",
+      "Within 1 business day",
+      "Within 3 business days",
+      "At least 3 days before closing"
+    ],
+    "answerIndex": 2,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-1690207-v209",
+    "law": "TRID",
+    "stem": "Heads up: Exam check: When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "Within 1 business day",
+      "At least 3 days before closing",
+      "At least 7 business days before closing",
+      "Within 3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-3613523-v210",
+    "law": "TRID",
+    "stem": "Scenario: Under federal law, When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "Within 1 business day",
+      "Within 3 business days",
+      "At least 7 business days before closing",
+      "At least 3 days before closing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-8236402-v211",
+    "law": "TRID",
+    "stem": "Tip: Remember: When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 7 business days before closing",
+      "At least 3 days before closing",
+      "Within 3 business days",
+      "Within 1 business day"
+    ],
+    "answerIndex": 2,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-7276287-v212",
+    "law": "TRID",
+    "stem": "Key fact: For the test, When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 3 days before closing",
+      "Within 3 business days",
+      "Within 1 business day",
+      "At least 7 business days before closing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-5793701-v213",
+    "law": "TRID",
+    "stem": "Note: What applies to When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 3 days before closing",
+      "At least 7 business days before closing",
+      "Within 3 business days",
+      "Within 1 business day"
+    ],
+    "answerIndex": 2,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-133413-v214",
+    "law": "TRID",
+    "stem": "Check: Which statement is correct about How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "1 business day",
+      "No timing rule",
+      "7 calendar days",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-1461634-v215",
+    "law": "TRID",
+    "stem": "Heads up: Exam check: How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "No timing rule",
+      "3 business days",
+      "7 calendar days",
+      "1 business day"
+    ],
+    "answerIndex": 1,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-1432157-v216",
+    "law": "TRID",
+    "stem": "Scenario: Under federal law, How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "1 business day",
+      "7 calendar days",
+      "3 business days",
+      "No timing rule"
+    ],
+    "answerIndex": 2,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-3017137-v217",
+    "law": "TRID",
+    "stem": "Tip: Remember: How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "1 business day",
+      "No timing rule",
+      "7 calendar days",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-6521637-v218",
+    "law": "TRID",
+    "stem": "Key fact: For the test, How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "No timing rule",
+      "3 business days",
+      "1 business day",
+      "7 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-1297472-v219",
+    "law": "TRID",
+    "stem": "Note: What applies to How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "No timing rule",
+      "1 business day",
+      "7 calendar days",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-9145868-v220",
+    "law": "TRID",
+    "stem": "Check: Which statement is correct about Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "Change in insurance carrier",
+      "Borrower name typo",
+      "APR becomes inaccurate beyond tolerance",
+      "Seller credit correction"
+    ],
+    "answerIndex": 2,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-2848775-v221",
+    "law": "TRID",
+    "stem": "Heads up: Exam check: Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "Seller credit correction",
+      "Change in insurance carrier",
+      "APR becomes inaccurate beyond tolerance",
+      "Borrower name typo"
+    ],
+    "answerIndex": 2,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-3323135-v222",
+    "law": "TRID",
+    "stem": "Scenario: Under federal law, Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "Seller credit correction",
+      "Change in insurance carrier",
+      "Borrower name typo",
+      "APR becomes inaccurate beyond tolerance"
+    ],
+    "answerIndex": 3,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-7485845-v223",
+    "law": "TRID",
+    "stem": "Tip: Remember: Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "APR becomes inaccurate beyond tolerance",
+      "Seller credit correction",
+      "Borrower name typo",
+      "Change in insurance carrier"
+    ],
+    "answerIndex": 0,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-7861405-v224",
+    "law": "TRID",
+    "stem": "Key fact: For the test, Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "APR becomes inaccurate beyond tolerance",
+      "Change in insurance carrier",
+      "Seller credit correction",
+      "Borrower name typo"
+    ],
+    "answerIndex": 0,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-4950710-v225",
+    "law": "TRID",
+    "stem": "Note: What applies to Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "Change in insurance carrier",
+      "APR becomes inaccurate beyond tolerance",
+      "Seller credit correction",
+      "Borrower name typo"
+    ],
+    "answerIndex": 1,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "respa-3044180-v226",
+    "law": "RESPA",
+    "stem": "Check: Which statement is correct about What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Discrimination in credit",
+      "Kickbacks and unearned fees for referrals",
+      "Negative amortization",
+      "Prepayment penalties"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-4585829-v227",
+    "law": "RESPA",
+    "stem": "Heads up: Exam check: What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Discrimination in credit",
+      "Prepayment penalties",
+      "Negative amortization",
+      "Kickbacks and unearned fees for referrals"
+    ],
+    "answerIndex": 3,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-8133125-v228",
+    "law": "RESPA",
+    "stem": "Scenario: Under federal law, What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Kickbacks and unearned fees for referrals",
+      "Negative amortization",
+      "Prepayment penalties",
+      "Discrimination in credit"
+    ],
+    "answerIndex": 0,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-8516553-v229",
+    "law": "RESPA",
+    "stem": "Tip: Remember: What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Prepayment penalties",
+      "Kickbacks and unearned fees for referrals",
+      "Discrimination in credit",
+      "Negative amortization"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-9427859-v230",
+    "law": "RESPA",
+    "stem": "Key fact: For the test, What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Discrimination in credit",
+      "Prepayment penalties",
+      "Negative amortization",
+      "Kickbacks and unearned fees for referrals"
+    ],
+    "answerIndex": 3,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-3220916-v231",
+    "law": "RESPA",
+    "stem": "Note: What applies to What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Negative amortization",
+      "Kickbacks and unearned fees for referrals",
+      "Discrimination in credit",
+      "Prepayment penalties"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "ecoa-2445415-v232",
+    "law": "ECOA",
+    "stem": "Check: Which statement is correct about Adverse action notice for a completed application is due within:",
+    "choices": [
+      "10 calendar days",
+      "30 calendar days",
+      "3 business days",
+      "60 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "ecoa-6860239-v233",
+    "law": "ECOA",
+    "stem": "Heads up: Exam check: Adverse action notice for a completed application is due within:",
+    "choices": [
+      "60 calendar days",
+      "3 business days",
+      "10 calendar days",
+      "30 calendar days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "ecoa-2227945-v234",
+    "law": "ECOA",
+    "stem": "Scenario: Under federal law, Adverse action notice for a completed application is due within:",
+    "choices": [
+      "30 calendar days",
+      "3 business days",
+      "60 calendar days",
+      "10 calendar days"
+    ],
+    "answerIndex": 0,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "ecoa-6800656-v235",
+    "law": "ECOA",
+    "stem": "Tip: Remember: Adverse action notice for a completed application is due within:",
+    "choices": [
+      "30 calendar days",
+      "3 business days",
+      "10 calendar days",
+      "60 calendar days"
+    ],
+    "answerIndex": 0,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  }
+]
